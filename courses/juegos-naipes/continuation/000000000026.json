@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "belot",
+  "generatedAt": "2026-11-29T11:42:21.217Z",
+  "steps": [
+    {
+      "id": "karnoffel",
+      "unitId": "juegos-del-mundo",
+      "topicId": "karnoffel",
+      "title": "Karnöffel",
+      "objective": "Win at least three of the five tricks in a hand to score the round points and ultimately reach the agreed target score (commonly 101).",
+      "brief": "Players: 4 (two teams of two) or 6 (three teams). Deck: standard 52‑card pack; each player receives five cards. Deal: one card face‑up to each player; the lowest‑ranking face‑up card determines the trump suit (the suit of that card). After the trump is set, the dealer distributes the remaining cards (four more to each player). The dealer may propose to increase the round value by 3 points; opponents may accept or surrender (giving the proposer 4 points). Play: Forehand leads any card except the 7 of the trump suit. Play proceeds clockwise; there is no obligation to follow suit. The trick is taken by the highest card of the led suit unless a trump or a special card (e.g., the 7 of trump) is played, in which case the highest trump or special card wins. The winner of the trick leads the next. Scoring: The side that wins three or more tricks scores the round value (normally 4 points, possibly increased by proposals). The game continues hand‑by‑hand until a side reaches the target score (typically one more than a multiple of ten, e.g., 101). End condition: first side to reach or exceed the target wins the match.\nVariante y reglas investigadas para este paso. Fuentes: https://www.parlettgames.uk/histocs/karnoeffel.html ; https://www.youtube.com/watch?v=1NsdUg7m_7U ; https://playinginhistory.wordpress.com/2017/10/23/a-kerfuffle-over-karnoffel. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "karnoffel",
+        "aliases": [
+          "Karnöffel",
+          "Karnoffel"
+        ],
+        "sources": [
+          "https://www.parlettgames.uk/histocs/karnoeffel.html",
+          "https://www.youtube.com/watch?v=1NsdUg7m_7U",
+          "https://playinginhistory.wordpress.com/2017/10/23/a-kerfuffle-over-karnoffel"
+        ]
+      }
+    },
+    {
+      "id": "loo",
+      "unitId": "juegos-del-mundo",
+      "topicId": "loo",
+      "title": "Loo",
+      "objective": "Capture at least one trick per hand; players who fail to take any trick must add to the pool (are \"looed\").",
+      "brief": "Players: 4‑10 (optimal 5‑6). Deck: standard 52‑card pack; the Jack of clubs (Pam) is the absolute highest card, outranking all trumps. Deal: dealer stakes three chips (a \"single\") into the pool, then deals three cards to each player, places three face‑down cards in the \"Miss\" hand, and turns the next card face‑up to establish trump. Each player then receives two additional cards (five total). Play: Play proceeds clockwise; the leader may lead any card. Players must follow suit if possible and must play a higher card of the same suit if they can; if they cannot follow suit, they may play a trump, and if they have a trump they must play a higher trump than any already played. If unable to follow suit or trump, any card may be played. The trick is won by the highest trump, or if no trump is played, by the highest card of the led suit; Pam (Jack of clubs) beats all. The winner of the trick leads the next. Scoring: Each trick taken earns the winner one‑third of the pool. A player who wins no tricks is \"looed\" and must add three chips to the pool, which may increase the pool to a \"double\" for the next hand. The game continues as long as players wish, with the pool rolling over between hands. End condition: the session ends when players agree to stop; scores are tallied from the pool shares earned during play.\nVariante y reglas investigadas para este paso. Fuentes: https://bargames101.com/loo-card-game ; https://www.parlettgames.uk/histocs/loo.html ; https://www.pagat.com/rams/loo.html. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "loo",
+        "aliases": [
+          "Loo",
+          "Loo (Five‑Card)"
+        ],
+        "sources": [
+          "https://bargames101.com/loo-card-game",
+          "https://www.parlettgames.uk/histocs/loo.html",
+          "https://www.pagat.com/rams/loo.html"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Both Karnöffel and Loo survive as rare historic trick‑taking games that can be taught using only the indexed sources. Karnöffel (c. 15th‑century Germany) is a partnership trick‑taking game played with a 52‑card French‑suited pack, five cards per player, a trump suit chosen by the lowest face‑up card, and a special hierarchy that ignores the usual follow‑suit rule. Loo (early 19th‑century England) is a five‑card trick‑taking game for 4‑10 players using a standard 52‑card deck, with the Jack of clubs (Pam) acting as the absolute high card, a trump determined by a turned‑up card, and a scoring system that penalises players who win no tricks (the “loo”). Both games meet the criteria for traditional, non‑commercial, non‑betting play and are fully described in the provided excerpts.",
+    "sources": [
+      {
+        "title": "Karnöffel: David Parlett's history of",
+        "url": "https://www.parlettgames.uk/histocs/karnoeffel.html"
+      },
+      {
+        "title": "Karnoffel How To Play - 15th Century Card Game!",
+        "url": "https://www.youtube.com/watch?v=1NsdUg7m_7U"
+      },
+      {
+        "title": "A Kerfuffle Over Karnöffel | Playing in History",
+        "url": "https://playinginhistory.wordpress.com/2017/10/23/a-kerfuffle-over-karnoffel"
+      },
+      {
+        "title": "Loo Card Game: Rules And How to Play?",
+        "url": "https://bargames101.com/loo-card-game"
+      },
+      {
+        "title": "Loo: historic card game described by David Parlett",
+        "url": "https://www.parlettgames.uk/histocs/loo.html"
+      },
+      {
+        "title": "Loo - card game rules",
+        "url": "https://www.pagat.com/rams/loo.html"
+      }
+    ]
+  }
+}
