@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "loo",
+  "generatedAt": "2026-12-01T20:42:02.010Z",
+  "steps": [
+    {
+      "id": "ecarte",
+      "unitId": "juegos-del-mundo",
+      "topicId": "ecarte",
+      "title": "Écarté",
+      "objective": "Ser el primer jugador en alcanzar 5 puntos mediante la captura de trucos y bonificaciones especiales en cada mano.",
+      "brief": "Jugadores: 2. Baraja: mazo piquet de 32 cartas (se retiran 2‑6 y jokers). Rangos: K > Q > J > A > 10 > 9 > 8 > 7. Preparación: se elige al crupier, quien reparte 5 cartas a cada jugador y voltea la siguiente carta como triunfo. Fase de propuesta: el no‑crupier puede aceptar la mano o proponer un intercambio de cartas con el stock; el crupier decide aceptar o rechazar. Si se acepta, ambos descartan y roban hasta reponer 5 cartas. Juego: el no‑crupier inicia el primer truco. Cada jugador debe seguir palo; si no puede, debe triunfar si tiene; si tampoco, puede descartar cualquier carta. Obligación de ganar el truco cuando sea posible. Puntuación: ganar 3 o 4 trucos otorga 1 punto; ganar los 5 trucos otorga 2 puntos. Si el rey de triunfo se declara correctamente al inicio, el crupier suma 1 punto extra. La partida concluye cuando un jugador acumula 5 puntos. Tradicional: true, Variante menor: false, categoría: \"trick-taking\".\nVariante y reglas investigadas para este paso. Fuentes: https://cardrulesplus.com/printables/ecarte.pdf ; https://officialgamerules.org/game-rules/ecarte ; https://officialgamerules.org?p=4011. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "ecarte",
+        "aliases": [
+          "Écarté",
+          "Ecarté"
+        ],
+        "sources": [
+          "https://cardrulesplus.com/printables/ecarte.pdf",
+          "https://officialgamerules.org/game-rules/ecarte",
+          "https://officialgamerules.org?p=4011"
+        ]
+      }
+    },
+    {
+      "id": "kemps",
+      "unitId": "juegos-del-mundo",
+      "topicId": "kemps",
+      "title": "Kemps",
+      "objective": "Ser la primera pareja en obtener las cinco letras K‑E‑M‑P‑S acumulando la mayor cantidad de rondas ganadas mediante señales y cuádruples de mismo rango.",
+      "brief": "Jugadores: número par (mínimo 4), en parejas sentadas frente a frente. Baraja: baraja completa de 52 cartas, sin jokers. Preparación: se baraja y el crupier revela cuatro cartas boca arriba en el centro (la mesa). Cada jugador recibe cuatro cartas en mano; el resto forma el stock. Desarrollo: en cada turno, los jugadores pueden intercambiar cartas de su mano con las expuestas en la mesa, una a una, sin límite de turnos, siempre que haya cartas visibles. El objetivo individual es formar una póker de cuatro cartas del mismo rango (cuádruple). Cuando una pareja logra una cuádruple, un miembro hace una señal preacordada; el compañero debe reconocerla y gritar \"Kemps!\". Si la señal es válida, la pareja gana la ronda y anota una letra del conjunto K‑E‑M‑P‑S; la primera pareja que complete las cinco letras gana el juego. Si se llama \"Kemps!\" incorrectamente, la pareja pierde una letra. El juego continúa con nuevas rondas, rotando el crupier en sentido horario. Fin de partida: cuando una pareja completa las cinco letras, se declara vencedora. Tradicional: true, Variante menor: false, categoría: \"matching\".\nVariante y reglas investigadas para este paso. Fuentes: https://www.catsatcards.com/Games/Kemps.html ; https://gamerules.com/rules/kemps-drinking-game ; https://gameoll.com/how-to-play-kemps-the-card-game. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "kemps",
+        "aliases": [
+          "Kemps"
+        ],
+        "sources": [
+          "https://www.catsatcards.com/Games/Kemps.html",
+          "https://gamerules.com/rules/kemps-drinking-game",
+          "https://gameoll.com/how-to-play-kemps-the-card-game"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Se revisaron tres documentos sobre Écarté (índices 0‑2) y cuatro sobre Kemps (índices 3‑5). Ambos juegos están completamente descritos: reglas, preparación, desarrollo de la partida, puntuación y condición de victoria. No se halló información suficiente para otros juegos tradicionales en los índices disponibles, por lo que sólo se incluyeron estos dos.",
+    "sources": [
+      {
+        "title": "Écarté",
+        "url": "https://cardrulesplus.com/printables/ecarte.pdf"
+      },
+      {
+        "title": "Écarté Rules: How to Play the French Card Game",
+        "url": "https://officialgamerules.org/game-rules/ecarte"
+      },
+      {
+        "title": "Écarté Rules: How to Play the French Card Game",
+        "url": "https://officialgamerules.org?p=4011"
+      },
+      {
+        "title": "How To Play Kemps",
+        "url": "https://www.catsatcards.com/Games/Kemps.html"
+      },
+      {
+        "title": "Kemps Card Game Rules - Learn How To Play With Game Rules",
+        "url": "https://gamerules.com/rules/kemps-drinking-game"
+      },
+      {
+        "title": "How To Play Kemps The Card Game | GameOLL",
+        "url": "https://gameoll.com/how-to-play-kemps-the-card-game"
+      }
+    ]
+  }
+}
