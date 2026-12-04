@@ -3,7 +3,7 @@
   "startStepId": "que-llamamos-ia",
   "learnerContext": "El punto de partida es el uso práctico de asistentes de programación. Interesan las diferencias observables entre modelos, la consulta de documentos, las herramientas y los agentes, y cómo verificar las respuestas.",
   "cursor": {
-    "lastLessonId": "fd924e4a-89ce-4c3f-82a8-97128d98bbcf",
-    "nextStepId": "contexto-rag-y-ajuste-fino"
+    "lastLessonId": "9bd88c0d-69df-4ceb-9ec4-c3d38549f81c",
+    "nextStepId": "que-conecta-mcp"
   }
 }

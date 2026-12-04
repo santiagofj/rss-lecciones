@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "kemps",
+  "generatedAt": "2026-12-04T04:03:49.065Z",
+  "steps": [
+    {
+      "id": "sueca",
+      "unitId": "juegos-del-mundo",
+      "topicId": "sueca",
+      "title": "Sueca",
+      "objective": "Capture more than half of the total card points (60 out of 120) in tricks as a partnership.",
+      "brief": "Four players sit opposite their partners. A 40‑card deck is used (standard 52‑card French deck stripped of 8s, 9s and 10s). Each player receives 10 cards; the bottom card of the deck is turned face‑up to establish trumps. The player to the dealer’s right leads the first trick. Players must follow suit if possible; if they cannot, they may play any card, including a trump. The highest trump wins the trick, otherwise the highest card of the led suit wins. The winner of the trick captures its cards, adds their point values (Ace = 11, Seven = 10, King = 4, Jack = 3, Queen = 2, others = 0), and leads the next trick. After all ten tricks the team’s points are summed; more than 60 points wins the hand, earning 1, 2 or 4 game points depending on the total (61‑90 = 1, 91‑119 = 2, 120 = 4). Play continues until a partnership reaches the agreed game total (commonly 4).\nVariante y reglas investigadas para este paso. Fuentes: https://lovecardgames.com/sueca ; https://cardrulesplus.com/games/sueca ; https://www.pagat.com/aceten/sueca.html. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "sueca",
+        "aliases": [
+          "Sueca",
+          "Portuguese Sueca"
+        ],
+        "sources": [
+          "https://lovecardgames.com/sueca",
+          "https://cardrulesplus.com/games/sueca",
+          "https://www.pagat.com/aceten/sueca.html"
+        ]
+      }
+    },
+    {
+      "id": "war",
+      "unitId": "juegos-del-mundo",
+      "topicId": "war",
+      "title": "War",
+      "objective": "Be the first player to acquire the entire deck.",
+      "brief": "Two to four players use a standard 52‑card Anglo‑American deck (jokers removed). The deck is shuffled and dealt evenly, each player receiving a face‑down stack. Players simultaneously turn the top card of their stack face‑up; the highest rank (A >K > Q > J > 10 > … > 2) wins the battle and collects all played cards, placing them face‑down at the bottom of their stack. If the face‑up cards are of equal rank a war ensues: each player places one card face‑down then another face‑up; the higher face‑up card claims all cards on the table. If a further tie occurs the process repeats. Play continues until one player controls all cards (or, optionally, until a predetermined round count, after which the player with the most cards wins).\nVariante y reglas investigadas para este paso. Fuentes: https://mccormickcaregroup.ca/app/uploads/2023/11/War-Card-Game.pdf ; https://www.coololdgames.com/card-games/war ; https://www.mplgames.com/blog/war-card-game. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "war",
+        "aliases": [
+          "War",
+          "High‑Low",
+          "Battle"
+        ],
+        "sources": [
+          "https://mccormickcaregroup.ca/app/uploads/2023/11/War-Card-Game.pdf",
+          "https://www.coololdgames.com/card-games/war",
+          "https://www.mplgames.com/blog/war-card-game"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Using the indexed sources we extracted complete rule sets for two traditional trick‑taking games: Sueca and War. The Sueca articles (indices 0‑2) provide the partnership format, 40‑card deck composition, trump selection, point values, trick and hand scoring, and match termination. The War documents (indices 3‑5) describe the two‑player (or up to four) version with a full 52‑card deck, simultaneous reveal, war resolution, and win condition. No other indexed source contains a full description of another traditional game, so only these two can be reliably taught.",
+    "sources": [
+      {
+        "title": "Play Sueca Online Free — No Signup | Love Card Games",
+        "url": "https://lovecardgames.com/sueca"
+      },
+      {
+        "title": "How to Play Sueca | CardRules+",
+        "url": "https://cardrulesplus.com/games/sueca"
+      },
+      {
+        "title": "Sueca - card game rules",
+        "url": "https://www.pagat.com/aceten/sueca.html"
+      },
+      {
+        "title": "War Card Game - McCormick Care Group",
+        "url": "https://mccormickcaregroup.ca/app/uploads/2023/11/War-Card-Game.pdf"
+      },
+      {
+        "title": "War Card Game Rules | How to Play & Tips",
+        "url": "https://www.coololdgames.com/card-games/war"
+      },
+      {
+        "title": "A Comprehensive Guide to Play War Card Game",
+        "url": "https://www.mplgames.com/blog/war-card-game"
+      }
+    ]
+  }
+}
