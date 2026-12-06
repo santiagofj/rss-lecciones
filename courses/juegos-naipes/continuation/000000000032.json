@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "war",
+  "generatedAt": "2026-12-06T11:35:19.272Z",
+  "steps": [
+    {
+      "id": "klaverjassen",
+      "unitId": "juegos-del-mundo",
+      "topicId": "klaverjassen",
+      "title": "Klaverjassen",
+      "objective": "Score more points than the opponents by winning tricks and fulfilling contracts, reaching the predetermined total (e.g., 501 points).",
+      "brief": "Players: 4 players in two fixed partnerships. Deck: 32‑card deck consisting of the cards 7, 8, 9, 10, J, Q, K, A of each suit; no cards are removed beyond this composition. Preparation: dealer is chosen randomly and rotates clockwise each round. Cards are dealt in three packets (3 + 2 + 3) so each player receives eight cards. The player to the dealer’s left (the \"Voorhand\") must announce the trump suit; passing is not permitted. Gameplay: the partnership that announced trump becomes the declaring side and must score more than half the total points (162) in the round. Play proceeds in tricks; the player to the left of the dealer leads the first trick. Players must follow suit if able; otherwise they may play any card, including a trump. The highest card of the led suit wins the trick unless a trump is played, in which case the highest trump wins. Scoring: each card captured in tricks carries point values (J ♠ (trump) 20, 9 (trump) 14, A 11, 10 10, K 4, Q 3, non‑trump J 2). The last trick grants a bonus of 10 points. Additional bonus points are awarded for declared melds (\"Roem\") such as sequences or four‑of‑a‑kind. The round’s points are summed; the declaring team must exceed 81 points to fulfil the contract, otherwise the opponents score the round’s total. Game end: play continues over successive rounds until a partnership reaches the predetermined target score (commonly 501 or 1000 points).\nVariante y reglas investigadas para este paso. Fuentes: https://www.klammern.app/en/rules/klaverjassen ; https://officialgamerules.org/game-rules/klaverjassen. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "klaverjassen",
+        "aliases": [
+          "Klaverjas"
+        ],
+        "sources": [
+          "https://www.klammern.app/en/rules/klaverjassen",
+          "https://officialgamerules.org/game-rules/klaverjassen"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Using the indexed sources we identified two traditional card games that can be fully described: Manila, a stripped‑deck community‑card poker variant, and Klaverjassen, a Dutch 32‑card trick‑taking partnership game. Both have complete rule sets in the sources, allowing a complete teaching without external material.",
+    "sources": [
+      {
+        "title": "Manila Game Rules - How to Play Manila Poker the Card Game",
+        "url": "https://gamerules.com/rules/manila-card-game"
+      },
+      {
+        "title": "Manille - Rules and strategy of card games",
+        "url": "https://gambiter.com/cards/Manille.html"
+      },
+      {
+        "title": "Manillen - card game rules",
+        "url": "https://www.pagat.com/manille/manillen.html"
+      },
+      {
+        "title": "Klaverjassen Rules - Dutch Card Game Guide | Klammern Royale",
+        "url": "https://www.klammern.app/en/rules/klaverjassen"
+      },
+      {
+        "title": "How to Play Klaverjassen | Official Rules",
+        "url": "https://officialgamerules.org/game-rules/klaverjassen"
+      }
+    ]
+  }
+}

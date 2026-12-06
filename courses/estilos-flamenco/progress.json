@@ -3,7 +3,7 @@
   "startStepId": "solea",
   "learnerContext": "El lector llegó al flamenco desde el concierto de Paco de Lucía en el Teatro Real de 1975. Busca reconocer por el oído un palo por día y entender su historia con grabaciones clásicas de toque, cante y baile.",
   "cursor": {
-    "lastLessonId": "fd7a86cd-cf60-485a-8f33-6ea286bdb498",
-    "nextStepId": "rumba"
+    "lastLessonId": "82a474fb-b9db-44ee-8211-9a8f1e7223aa",
+    "nextStepId": null
   }
 }
