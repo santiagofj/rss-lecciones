@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "klaverjassen",
+  "generatedAt": "2026-12-08T14:03:44.351Z",
+  "steps": [
+    {
+      "id": "sheepshead",
+      "unitId": "juegos-del-mundo",
+      "topicId": "sheepshead",
+      "title": "Sheepshead",
+      "objective": "Capturar trucos que sumen al menos 61 puntos (la mayoría de los 120 puntos del mazo) para ganar la mano.",
+      "brief": "Se juega con una baraja alemana de 32 cartas (7‑A de cada palo; se utilizan los valores A = 11, 10 = 10, K = 4, Q = 3, J = 2). Se reparten 6 cartas a cada jugador y se dejan 2 cartas boca abajo (el \"blind\"). Un jugador puede \"pick\" el blind; si lo hace toma las dos cartas y descarta dos, y luego lanza un dado para designar a su compañero (contando en sentido horario). El juego se desarrolla en rondas de trucos: el jugador a la izquierda del que tomó la primera carta lidera. Cada jugador debe seguir el palo liderado si posee esa carta; si no, debe jugar un triunfo si tiene alguno. Los triunfos son, en orden descendente, todas las reinas, luego todas las jotas y después los diamantes (que actúan como triunfo permanente). Después de 10 trucos (en una partida de cinco jugadores) se cuentan los puntos de las cartas ganadas. El equipo del picker + su compañero gana si alcanzan ≥ 61 puntos; de lo contrario, los defensores ganan y reciben el doble de la puntuación. La partida continúa con nuevas manos, rotando la posición del repartidor.\nVariante y reglas investigadas para este paso. Fuentes: https://www.thespiel.net/files/sheepshead.pdf ; https://www.pagat.com/schafkopf/shep.html ; https://www.coololdgames.com/card-games/trick-taking/sheepshead. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "sheepshead",
+        "aliases": [
+          "Sheepshead",
+          "Schafkopf",
+          "Schafkopf (German)"
+        ],
+        "sources": [
+          "https://www.thespiel.net/files/sheepshead.pdf",
+          "https://www.pagat.com/schafkopf/shep.html",
+          "https://www.coololdgames.com/card-games/trick-taking/sheepshead"
+        ]
+      }
+    },
+    {
+      "id": "french-tarot",
+      "unitId": "juegos-del-mundo",
+      "topicId": "french-tarot",
+      "title": "French Tarot",
+      "objective": "Como tomador, conseguir la cantidad de puntos establecida por los oudlers (56, 51, 41 o 36) para superar a los tres defensores y obtener la bonificación del contrato.",
+      "brief": "Se utiliza una baraja de Tarot de 78 cartas: 21 triunfos numerados, el Excuse y cuatro palos (picas, corazones, diamantes y tréboles) de 14 cartas (K, Q, C, J, 10‑1). En la variante de cuatro jugadores se reparten 18 cartas a cada uno y se colocan 6 cartas boca abajo en el \"chien\". Tras el reparto, sigue una fase de puja en sentido antihorario; el jugador que ofrezca el contrato más alto se convierte en tomador y juega solo contra los demás. Según el contrato (prise ×1, garde ×2, garde sans ×4, garde contre ×6) se determina un multiplicador. El tomador toma el chien (puede incorporarlo o descartarse según la variante) y luego comienza la fase de juego, también antihoraria. Cada truco se gana con la carta más alta del palo liderado, salvo que se juegue un triunfo, que siempre supera a los palos. El Excuse puede jugarse en cualquier momento y no gana ni pierde el truco. Al final de la mano se cuentan los puntos de las cartas (K = 4½, Q = 3½, C = 2½, J = 1½, demás = ½) y se determina cuántos oudlers posee el tomador (el 1‑de‑trump, el 21‑de‑trump y el Excuse). Según el número de oudlers, el objetivo de puntos es 56, 51, 41 o 36. La puntuación final es (25 + diferencia de puntos) × multiplicador, más bonificaciones por \"poignée\", \"petit au bout\" y \"chelem\". Cuando se han jugado los 18 trucos, se declara el ganador del mano y se inicia una nueva ronda.\nVariante y reglas investigadas para este paso. Fuentes: https://thejokerhouse.com/en/card-games/french-tarot-rules ; https://thejokerhouse.com/en/content/119-french-tarot-rules ; https://pointster.app/games/french-tarot. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "french-tarot",
+        "aliases": [
+          "French Tarot",
+          "Tarot français",
+          "Tarot (French)"
+        ],
+        "sources": [
+          "https://thejokerhouse.com/en/card-games/french-tarot-rules",
+          "https://thejokerhouse.com/en/content/119-french-tarot-rules",
+          "https://pointster.app/games/french-tarot"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Se revisaron dos conjuntos de fuentes indexadas. Los documentos 0‑2 describen con detalle el juego de naipes alemán Sheepshead, incluyendo la composición del mazo de 32 cartas, la mecánica de reparto (6 cartas por jugador y un \"blind\" de dos cartas), la fase de picking, la determinación del compañero mediante tirada de dado y la secuencia completa de juego: seguir palo, usar triunfos (reinas, jotas y diamantes) y la cuenta de puntos (A=11,10=10,K=4,Q=3,J=2) cuyo total es 120; el objetivo es conseguir al menos 61 puntos para ganar la mano. Los documentos 3‑5 cubren el juego francés de Tarot, describiendo el mazo de 78 cartas (21 triunfos, el Excuse y cuatro palos de 14), la distribución (18 cartas por jugador y 6 en el \"chien\"), la fase de puja (prise, garde, garde sans, garde contre) que define el multiplicador, el desarrollo de la partida en sentido antihorario, la obligación de seguir palo o triunfar y la valoración de cartas en puntos, con los \"oudlers\" que fijan el umbral de victoria (56‑51‑41‑36). Ambos juegos son tradicionales, de tipo truc‑taking, sin variantes menores y se sustentan plenamente en los pasajes citados.",
+    "sources": [
+      {
+        "title": "Sheepshead Rules - The Spiel",
+        "url": "https://www.thespiel.net/files/sheepshead.pdf"
+      },
+      {
+        "title": "Sheepshead - card game rules",
+        "url": "https://www.pagat.com/schafkopf/shep.html"
+      },
+      {
+        "title": "How to Play Sheepshead | Card Game Rules & Scoring",
+        "url": "https://www.coololdgames.com/card-games/trick-taking/sheepshead"
+      },
+      {
+        "title": "French tarot rules: how to play and score",
+        "url": "https://thejokerhouse.com/en/card-games/french-tarot-rules"
+      },
+      {
+        "title": "French tarot rules: how to play and score",
+        "url": "https://thejokerhouse.com/en/content/119-french-tarot-rules"
+      },
+      {
+        "title": "French Tarot Rules and Scoring: How to Count Points",
+        "url": "https://pointster.app/games/french-tarot"
+      }
+    ]
+  }
+}
