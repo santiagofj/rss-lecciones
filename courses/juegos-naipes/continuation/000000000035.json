@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "french-tarot",
+  "generatedAt": "2026-12-09T16:08:55.031Z",
+  "steps": [
+    {
+      "id": "trionfi-italian",
+      "unitId": "juegos-del-mundo",
+      "topicId": "trionfi-italian",
+      "title": "Trionfi (Italian Tarot)",
+      "objective": "Obtener la mayor cantidad de puntos al final de la partida mediante la captura de bazas y la posesión de cartas de triunfo de alto valor.",
+      "brief": "Se juega con una baraja de 78 cartas compuesta por cuatro palos (oros, copas, espadas y bastos) de 14 cartas cada uno y 21 triunfos más el Asfalto (Fool). La partida es de 4 o más jugadores que se sientan en sentido antihorario. Se reparte un número fijo de cartas (dependiendo del número de jugadores) y el resto forma el mazo. Cada jugador sigue el palo si puede; si no, debe jugar un triunfo si posee; si tampoco, puede descartar cualquier carta. El Asfalto puede jugarse en cualquier bazas sin ganar ni perder la baza. Cada baza vale 1 punto; los triunfos especiales (Pagat, Mundo y Asfalto) tienen valores adicionales según la tabla de puntuación del documento. Al final de la partida, se suman los puntos de bazas y de triunfos especiales; el jugador con más puntos gana. No se emplean apuestas monetarias ni fichas externas. La variante descrita es la forma clásica de Trionfi para 4 jugadores, tal como se detalla en el documento de referencia.\nVariante y reglas investigadas para este paso. Fuentes: https://www.scribd.com/document/442579785/Game-of-Trionfi. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "trionfi-italian",
+        "aliases": [
+          "Trionfi",
+          "Italian Tarot",
+          "Trionfi di Milano"
+        ],
+        "sources": [
+          "https://www.scribd.com/document/442579785/Game-of-Trionfi"
+        ]
+      }
+    },
+    {
+      "id": "triomphe-french",
+      "unitId": "juegos-del-mundo",
+      "topicId": "triomphe-french",
+      "title": "Triomphe (French Ruff)",
+      "objective": "Acumular la mayor cantidad de puntos mediante la captura de bazas y la obtención de cartas de triunfo especiales.",
+      "brief": "Triomphe se juega con una baraja estándar de 52 cartas o con una variante de 32 cartas (eliminando los 2‑6) según la versión. La partida admite de 2 a 4 jugadores. Cada jugador recibe cinco cartas en la versión de dos jugadores; en versiones de tres o cuatro, se reparten más cartas según la regla local. El jugador a la derecha del crupier inicia la jugada y el juego procede en sentido antihorario. El objetivo principal es ganar bazas; los triunfos son designados al inicio de la partida y superan a cualquier carta de los palos normales. La puntuación asigna 1 punto por cada baza y bonificaciones por cartas de triunfo específicas (por ejemplo, el As del triunfo). La partida concluye cuando se agota el mazo o cuando un jugador alcanza una puntuación predefinida (por ejemplo, 30 puntos). La variante descrita corresponde a la forma histórica del siglo XV‑XVI documentada en la fuente de Grokipedia.\nVariante y reglas investigadas para este paso. Fuentes: https://grokipedia.com/page/Triomphe. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "triomphe-french",
+        "aliases": [
+          "Triomphe",
+          "French Ruff",
+          "Triunfo francés"
+        ],
+        "sources": [
+          "https://grokipedia.com/page/Triomphe"
+        ]
+      }
+    },
+    {
+      "id": "poch-german",
+      "unitId": "juegos-del-mundo",
+      "topicId": "poch-german",
+      "title": "Poch (German Pochen)",
+      "objective": "Obtener la mayor cantidad de fichas al ganar las distintas rondas de meld, poker y shedding.",
+      "brief": "Se utiliza una baraja francesa estándar de 52 cartas sin cartas excluidas. El juego admite de 2 a 6 jugadores, aunque la versión clásica se juega con 4. Cada jugador recibe cinco cartas, una a una, y la carta superior del mazo restante se voltea para determinar el palo de pago (trump). La partida consta de tres fases: 1) Melding: los jugadores revelan cartas del palo de pago (As, Rey, Reina, Jota y Diez) y recogen las fichas de los botes correspondientes; si poseen Rey y Reina del mismo palo, también toman el bote de matrimonio. 2) Poker: se realiza una ronda de apuestas y se compara la fuerza de la mano según la jerarquía tradicional (pares, tríos, escaleras, etc.). 3) Shedding: los jugadores intentan deshacerse de todas sus cartas siguiendo el orden de juego (jugar una carta del mismo palo o cualquier carta si no se puede seguir). Cada bazas y combinaciones especiales otorgan fichas adicionales. La partida termina cuando un jugador se queda sin cartas en la fase de shedding; ese jugador recibe los botes restantes y se declara ganador de la partida. Las reglas de meld, poker y shedding se describen en detalle en las fuentes 3, 4 y 5.\nVariante y reglas investigadas para este paso. Fuentes: https://gamerules.com/rules/poch ; https://www.pagat.com/stops/poch.html ; https://pagat.com/stops/poch.html. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "poch-german",
+        "aliases": [
+          "Poch",
+          "Pochen",
+          "Le Poque"
+        ],
+        "sources": [
+          "https://gamerules.com/rules/poch",
+          "https://www.pagat.com/stops/poch.html",
+          "https://pagat.com/stops/poch.html"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Se analizaron fuentes indexadas que describen tres juegos de naipes tradicionales: Trionfi (Italia), Triomphe (Francia) y Poch (Alemania). Cada fuente ofrece una descripción completa de la baraja, número de jugadores, fases de juego, reglas de jugada y sistemas de puntuación, lo que permite definir una variante completa y reproducible sin recurrir a materiales externos.",
+    "sources": [
+      {
+        "title": "Trionfi: Rules and Scoring Guide | PDF | Gaming Devices | Ephemera",
+        "url": "https://www.scribd.com/document/442579785/Game-of-Trionfi"
+      },
+      {
+        "title": "How to Play the Triumph Card Game: A UK Player's Guide",
+        "url": "https://hunglocthinh.com/how-to-play-the-triumph-card-game-a-uk-players-guide"
+      },
+      {
+        "title": "Triomphe — Grokipedia",
+        "url": "https://grokipedia.com/page/Triomphe"
+      },
+      {
+        "title": "POCH - Learn To Play With Gamerules.com",
+        "url": "https://gamerules.com/rules/poch"
+      },
+      {
+        "title": "Pochspiel - card game rules",
+        "url": "https://www.pagat.com/stops/poch.html"
+      },
+      {
+        "title": "Pochspiel - card game rules",
+        "url": "https://pagat.com/stops/poch.html"
+      }
+    ]
+  }
+}
