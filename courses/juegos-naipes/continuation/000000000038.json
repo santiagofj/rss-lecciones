@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "poch-german",
+  "generatedAt": "2026-12-11T19:11:28.671Z",
+  "steps": [
+    {
+      "id": "schnapsen",
+      "unitId": "juegos-del-mundo",
+      "topicId": "schnapsen",
+      "title": "Schnapsen",
+      "objective": "Be the first player to reach at least 66 card‑point values in a deal or win the last trick after the talon is closed.",
+      "brief": "Two players use a 20‑card deck (A,10,K,Q,J of each suit). Deal 5 cards to each (3 then 2) and turn the next card face‑up as trump; the rest form the stock placed crosswise over the trump card. Play proceeds in tricks: the leader may play any card while the stock remains, the winner of the trick draws first from the stock, the loser draws second. Before leading, a player may declare a marriage (K + Q of the same suit) for 20 points (40 if trump). At any time a player may close the stock, after which strict follow‑suit rules apply (follow suit, else trump, else overtrump, else any card). Card values are A = 11, 10 = 10, K = 4, Q = 3, J = 2. The deal ends when a player reaches 66 or more points and claims the win, or when the stock is exhausted and the last trick decides. Scoring of the deal awards 1, 2 or 3 game points depending on the opponent’s remaining points (33+, 1‑32, or 0). The match is played as a Bummerl, counting down from 7 game points; the first to reach zero wins.\nVariante y reglas investigadas para este paso. Fuentes: https://cardrulesplus.com/printables/schnapsen.pdf ; https://pickmeupgame.com/blogs/pick-me-up-blog/schnapsen-rules-explained-how-to-master-austria-s-classic-card-game ; https://squarescores.com/explore/schnapsen. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "schnapsen",
+        "aliases": [
+          "Schnapser",
+          "Sixty‑six (Austrian)"
+        ],
+        "sources": [
+          "https://cardrulesplus.com/printables/schnapsen.pdf",
+          "https://pickmeupgame.com/blogs/pick-me-up-blog/schnapsen-rules-explained-how-to-master-austria-s-classic-card-game",
+          "https://squarescores.com/explore/schnapsen"
+        ]
+      }
+    },
+    {
+      "id": "nain-jaune",
+      "unitId": "juegos-del-mundo",
+      "topicId": "nain-jaune",
+      "title": "Nain Jaune",
+      "objective": "Be the first player to discard all of your cards and collect the counters placed on the board.",
+      "brief": "The game uses a standard 52‑card French‑suited pack plus five special honour cards (♦10, ♣J, ♠Q, ♥K, ♦7) placed face‑up in a board with five compartments. It can be played by three or five participants. After each player antes a set number of counters to the board (15 total, distributed among the compartments), 9 cards are dealt to each player in a 5‑player game (or the appropriate number for three players). Play proceeds clockwise; on your turn you must play a card that continues a suit sequence on the table or start a new sequence with any rank. When you play an honour card (a “hoc”) and announce it, you receive one counter from each opponent; playing the honour also captures the counters placed on its corresponding box. The aim is to be the first to get rid of all cards. The round ends when a player empties their hand; that player receives counters from each opponent equal to the total point values of the cards left in the opponents’ hands (court cards =10, Aces =1, others = face value). Additional penalties apply for holding the ♦7 or any honour at the end, and an “Opera” (no opponent could play a card) doubles the losers’ payments. The game consists of a fixed number of rounds (typically 10 for five players, 12 for three).\nVariante y reglas investigadas para este paso. Fuentes: https://groups.google.com/g/rec.games.playing-cards/c/vWeJ4tVYnYw ; https://owiki.org/wiki/Lindor_(card_game) ; https://en.wikipedia.org/wiki/Nain_Jaune. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "nain-jaune",
+        "aliases": [
+          "Yellow Dwarf",
+          "Lindor"
+        ],
+        "sources": [
+          "https://groups.google.com/g/rec.games.playing-cards/c/vWeJ4tVYnYw",
+          "https://owiki.org/wiki/Lindor_(card_game)",
+          "https://en.wikipedia.org/wiki/Nain_Jaune"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Based on the indexed sources, two traditional trick‑taking/sh​edding card games meet all criteria for full documentation. Schnapsen is a two‑player Austrian trick‑taking game played with a 20‑card deck (A,10,K,Q,J of each suit) where players aim to reach 66 points through tricks, marriages and stock management. Nain Jaune (Yellow Dwarf) is a French shedding game for 3 or 5 players using a full 52‑card pack plus five special “honour” cards placed on a board; players discard cards in suit sequences, claim boxes, and aim to be first to empty their hand. Both have complete rule sets in the provided excerpts and are not among the excluded games.",
+    "sources": [
+      {
+        "title": "https://cardrulesplus.com/printables/schnapsen.pdf",
+        "url": "https://cardrulesplus.com/printables/schnapsen.pdf"
+      },
+      {
+        "title": "Schnapsen Rules Explained: Austria’s Classic Card Game | Pick Me Up – PickMeUp Party Game",
+        "url": "https://pickmeupgame.com/blogs/pick-me-up-blog/schnapsen-rules-explained-how-to-master-austria-s-classic-card-game"
+      },
+      {
+        "title": "How to Play Schnapsen: Rules & Scoring | SquareScores",
+        "url": "https://squarescores.com/explore/schnapsen"
+      },
+      {
+        "title": "Nain Jaune",
+        "url": "https://groups.google.com/g/rec.games.playing-cards/c/vWeJ4tVYnYw"
+      },
+      {
+        "title": "Nain Jaune ::: Open WIKI",
+        "url": "https://owiki.org/wiki/Lindor_(card_game)"
+      },
+      {
+        "title": "Nain Jaune",
+        "url": "https://en.wikipedia.org/wiki/Nain_Jaune"
+      }
+    ]
+  }
+}
