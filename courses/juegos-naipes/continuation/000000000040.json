@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "nain-jaune",
+  "generatedAt": "2026-12-13T17:11:53.877Z",
+  "steps": [
+    {
+      "id": "l-hombre",
+      "unitId": "juegos-del-mundo",
+      "topicId": "l-hombre",
+      "title": "L'Hombre",
+      "objective": "Declare a contract, take the required number of tricks and collect tokens to become the highest‑scoring player.",
+      "brief": "Players: 3 (optional 2‑4). Deck: 40‑card Spanish pack, no jokers. Deal: each receives 9 cards; remaining 13 form the talon. Auction: forehand opens, selecting a contract (Simple, Spade, Tourné, Simple Nolo, etc.) and optionally naming trump. Exchange: declarer may draw from talon as contract permits, then defenders in order. Play: clockwise trick‑taking; follow suit if possible, otherwise play any card; trump wins if no suit can follow. Scoring: tokens awarded per contract—1 token per opponent for Simple games, 2 for Nolo, 3 for Spade Solo, up to 5 for Nolo Ouvert. Declarer must meet trick requirement; otherwise pays tokens. End: game continues over successive hands until a player reaches a pre‑agreed token total (e.g., 20) and is declared winner.\nVariante y reglas investigadas para este paso. Fuentes: https://www.pagat.com/lhombre/lhombre.html ; https://whiteknucklecards.com/games/hombre.html. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "l-hombre",
+        "aliases": [
+          "L'Hombre",
+          "Hombre"
+        ],
+        "sources": [
+          "https://www.pagat.com/lhombre/lhombre.html",
+          "https://whiteknucklecards.com/games/hombre.html"
+        ]
+      }
+    },
+    {
+      "id": "ronda",
+      "unitId": "juegos-del-mundo",
+      "topicId": "ronda",
+      "title": "Ronda",
+      "objective": "Capture cards and score points through runs, pairs and triples to be the first to reach the target score.",
+      "brief": "Players: 2‑4. Deck: 40‑card Spanish pack (or Anglo‑American deck without 8,9,10); suits are irrelevant. Deal: each player gets 3 cards; 4 distinct cards are placed face‑up as the table layout (no initial runs). Play proceeds clockwise. On a turn a player must play one card from hand. If its rank matches a table card, the player captures that card and then captures the next higher rank, continuing upward until the sequence breaks (run capture). If no match, the card remains on the table. After all players have played their three cards, the dealer deals another three to each (no additional table cards). This repeats until the stock is exhausted. Calls: after each deal players may announce \"ronda\" for a pair in hand (1 point) or \"tringa\" for three of a kind (5 points); the highest valid call scores. Scoring: 1 point for each capture (missa), 1 point for each \"ronda\", 5 for each \"tringa\", plus 1 point for each captured card whose rank is above 20 at the end of the deck. The player who first reaches or exceeds 41 points wins the round; ties are broken by playing another deck. End: game ends when a player reaches the target score.\nVariante y reglas investigadas para este paso. Fuentes: https://playqahwa.com/games/ronda ; https://lmodire.com/guides/how-to-play-ronda ; https://gambiter.com/cards/fishing/ronda.html. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "ronda",
+        "aliases": [
+          "Ronda",
+          "Ronda (Moroccan)"
+        ],
+        "sources": [
+          "https://playqahwa.com/games/ronda",
+          "https://lmodire.com/guides/how-to-play-ronda",
+          "https://gambiter.com/cards/fishing/ronda.html"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Both indexed sources give complete rule sets for two traditional trick‑taking and matching games. The Pagat and Whiteknuckle pages detail L'Hombre’s auction, contract types, talon exchange, trick‑play and token scoring, enough for a full teaching. The Qahwa, Lmodire and Gambiter excerpts together describe Ronda’s deck, deal, table layout, capture mechanics, calls (ronda, tringa), scoring and win condition, providing a complete variant. No other indexed source describes a full game suitable for instruction.",
+    "sources": [
+      {
+        "title": "L'Hombre - card game rules",
+        "url": "https://www.pagat.com/lhombre/lhombre.html"
+      },
+      {
+        "title": "L'Hombre, Rules of Card Games",
+        "url": "https://whiteknucklecards.com/games/hombre.html"
+      },
+      {
+        "title": "Ronda Card Game: Rules and How to Play | Qahwa",
+        "url": "https://playqahwa.com/games/ronda"
+      },
+      {
+        "title": "How to Play Ronda: Rules of the Moroccan Card Game | Lmodire",
+        "url": "https://lmodire.com/guides/how-to-play-ronda"
+      },
+      {
+        "title": "Ronda - Rules and strategy of card games",
+        "url": "https://gambiter.com/cards/fishing/ronda.html"
+      }
+    ]
+  }
+}
