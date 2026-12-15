@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "ronda",
+  "generatedAt": "2026-12-15T22:47:48.874Z",
+  "steps": [
+    {
+      "id": "sevens",
+      "unitId": "juegos-del-mundo",
+      "topicId": "sevens",
+      "title": "Sevens",
+      "objective": "Be the first player to get rid of every card in hand by extending sequential runs of each suit starting from the sevens.",
+      "brief": "Players: 3–8. Deck: standard 52‑card French‑suit pack, no cards removed. Preparation: the dealer distributes the whole pack one card at a time clockwise; card counts may differ with odd numbers of players. Play proceeds in turns clockwise. The player who holds a seven of any suit may start a run by laying that seven on the table. Subsequent legal moves consist of playing the next higher or lower card of the same suit (e.g., after a 7 of diamonds, only the 6 or 8 of diamonds may be added, then the 5 or 9, etc.) to any existing run. If a player cannot play a legal card they must pass (knock) and the turn moves to the next player. The game continues until one player empties their hand; that player wins the round. Scoring: the round is usually winner‑take‑all, but a common variant scores the winner 0 and each opponent receives a penalty equal to the number of cards left in their hand (or the summed penalty points of face cards as in some rules). The overall game ends when a pre‑agreed number of rounds have been completed or a target score is reached.\nVariante y reglas investigadas para este paso. Fuentes: https://www.wikihow.com/Play-Sevens-%28Card-Game%29 ; https://www.coololdgames.com/card-games/shedding/sevens ; https://groupgames101.com/how-to-play-sevens. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "sevens",
+        "aliases": [
+          "Sevens",
+          "Sietes",
+          "Siete"
+        ],
+        "sources": [
+          "https://www.wikihow.com/Play-Sevens-%28Card-Game%29",
+          "https://www.coololdgames.com/card-games/shedding/sevens",
+          "https://groupgames101.com/how-to-play-sevens"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "The indexed sources (0‑2) give a complete description of Sevens, covering dealing, turn order, legal card placements, passing, win condition and scoring options. The information is sufficient to define a single, unambiguous variant that can be taught without external references.",
+    "sources": [
+      {
+        "title": "How to Play Sevens (Card Game): Rules & Best Strategies",
+        "url": "https://www.wikihow.com/Play-Sevens-%28Card-Game%29"
+      },
+      {
+        "title": "Sevens Card Game Rules | How to Play and Scoring Explained",
+        "url": "https://www.coololdgames.com/card-games/shedding/sevens"
+      },
+      {
+        "title": "How to Play Sevens Card Game (Rules and Instructions) | Group Games 101",
+        "url": "https://groupgames101.com/how-to-play-sevens"
+      },
+      {
+        "title": "Barbu Rules – How to Play This Classic Card Game | Editions de la Tour – Éditions de la Tour",
+        "url": "https://editionsdelatour.com/blogs/jeux-de-cartes-a-jouer-celebres/regle-du-barbu-comment-jouer"
+      },
+      {
+        "title": "Barbu - card game rules",
+        "url": "https://pagat.com/compendium/barbu.html"
+      }
+    ]
+  }
+}
