@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "sevens",
+  "generatedAt": "2026-12-16T14:02:39.198Z",
+  "steps": [
+    {
+      "id": "pinochle",
+      "unitId": "juegos-del-mundo",
+      "topicId": "pinochle",
+      "title": "Pinochle",
+      "objective": "Anotar al menos 500 puntos mediante combinaciones de meld y la captura de bazas en la fase de juego.",
+      "brief": "Jugadores: 4 (dos parejas). Baraja: 48 cartas de Pinochle (dos copias de 9‑A por palo, sin 2‑8). Preparación: se forman las 48 cartas, se baraja y se reparten 15 a cada jugador, dejando un pozo de 3 cartas boca abajo. Se inicia una subasta donde cada jugador propone un puntaje mínimo; el mayor gana el derecho a tomar el pozo y declarar el palo de triunfo. Tras el meld, los jugadores juegan 15 bazas siguiendo el palo o triunfos; no hay obligación de seguir palo. Cada baza se gana con el mayor triunfo o la carta más alta del palo liderado. Puntaje: se suman los puntos de meld (p.ej., pinochles, matrimonios, rondas) y los puntos de bazas (A=10, 10=10, K=4, Q=3, J=2, 9=0, última baza =10). La primera pareja que alcance 500 puntos gana la partida. La partida continúa mano a mano hasta lograr el objetivo.\nVariante y reglas investigadas para este paso. Fuentes: https://officialgamerules.org/game-rules/pinochle ; https://entertainment.howstuffworks.com/how-to-play-pinochle.htm ; https://www.pagat.com/marriage/pindd.html. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "pinochle",
+        "aliases": [
+          "Pinochle",
+          "Auction Pinochle"
+        ],
+        "sources": [
+          "https://officialgamerules.org/game-rules/pinochle",
+          "https://entertainment.howstuffworks.com/how-to-play-pinochle.htm",
+          "https://www.pagat.com/marriage/pindd.html"
+        ]
+      }
+    },
+    {
+      "id": "beggar-my-neighbour",
+      "unitId": "juegos-del-mundo",
+      "topicId": "beggar-my-neighbour",
+      "title": "Beggar‑My‑Neighbour",
+      "objective": "Obtener todas las cartas del mazo al final del juego, siendo el último jugador con cartas el vencedor.",
+      "brief": "Jugadores: 2‑6. Baraja: 52 cartas estándar sin exclusiones. Preparación: se reparte el mazo completo lo más uniformemente posible entre los jugadores, cada uno coloca su montón boca abajo sin mirar. El jugador a la izquierda del repartidor comienza volteando la carta superior a un montón central. Si la carta es numérica, el turno pasa al siguiente. Si es una figura o as, el siguiente jugador debe pagar un tributo de 1‑4 cartas según sea J, Q, K o A; si durante el tributo aparece otra figura, la obligación se transfiere al siguiente jugador. Cuando el tributo se paga sin que aparezca otra figura, el jugador que jugó la última figura recoge todo el montón central y lo coloca bajo su propio montón. El juego continúa hasta que un jugador posee todas las cartas; ese jugador gana la partida. No hay puntuación intermedia.\nVariante y reglas investigadas para este paso. Fuentes: https://cardrulesplus.com/games/beggar-my-neighbor ; https://paired.games/games/beggar-my-neighbour. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "beggar-my-neighbour",
+        "aliases": [
+          "Beggar My Neighbour",
+          "Beat Your Neighbour Out of Doors",
+          "Strip Jack Naked"
+        ],
+        "sources": [
+          "https://cardrulesplus.com/games/beggar-my-neighbor",
+          "https://paired.games/games/beggar-my-neighbour"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Se revisaron los cinco documentos indexados y sólo dos juegos tradicionales quedaron suficientemente documentados para describir una variante completa sin omitir fases esenciales. Pinochle (variante de subasta con baraja de 48 cartas) y Beggar‑My‑Neighbour (juego de “tributo” con baraja estándar) cumplen con todos los requisitos y no aparecen en la lista de exclusiones.",
+    "sources": [
+      {
+        "title": "Pinochle Card Game Rules – How to Play, Scoring & Strategy",
+        "url": "https://officialgamerules.org/game-rules/pinochle"
+      },
+      {
+        "title": "How to Play Pinochle: Tips and Guidelines | HowStuffWorks",
+        "url": "https://entertainment.howstuffworks.com/how-to-play-pinochle.htm"
+      },
+      {
+        "title": "Double deck Pinochle - card game rules",
+        "url": "https://www.pagat.com/marriage/pindd.html"
+      },
+      {
+        "title": "How to Play Beggar-My-Neighbor | CardRules+",
+        "url": "https://cardrulesplus.com/games/beggar-my-neighbor"
+      },
+      {
+        "title": "How to Play Beggar My Neighbour — 2 Player Rules | Two Player Games",
+        "url": "https://paired.games/games/beggar-my-neighbour"
+      }
+    ]
+  }
+}
