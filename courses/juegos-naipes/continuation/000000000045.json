@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "beggar-my-neighbour",
+  "generatedAt": "2026-12-18T09:17:10.708Z",
+  "steps": [
+    {
+      "id": "bela",
+      "unitId": "juegos-del-mundo",
+      "topicId": "bela",
+      "title": "Bela",
+      "objective": "Ser el primer jugador en alcanzar 501 puntos mediante la captura de trucos y la declaración de combinaciones (melds).",
+      "brief": "Jugadores: 2. Baraja: 32 cartas (se quitan del mazo estándar los valores 2‑6). Cartas excluidas: 2‑6 de cada palo. Preparación: se baraja y reparte 6 cartas a cada jugador en paquetes de tres. Se gira la siguiente carta para proponer el palo de triunfo; el jugador no repartidor (forehand) la acepta o la pasa. Si se acepta, el jugador que posee el siete del palo de triunfo puede intercambiarlo por la carta volteada. Después se reparten 3 cartas más a cada jugador, completando 9 cartas en mano. Secuencia de fases: 1) Intercambio opcional del siete de triunfo. 2) Declaración de combinaciones: el jugador con la mejor secuencia (cuatro o tres cartas consecutivas) anota 50 o 20 puntos; la combinación \"Bela\" (rey y reina del triunfo) vale 20 puntos. 3) Juego de trucos: forehand lidera el primer truco; los jugadores siguen el palo o juegan triunfo si no pueden seguir. Las cartas de triunfo se ordenan J‑9‑A‑10‑K‑Q‑8‑7; en los demás palos el orden es A‑10‑K‑Q‑J‑9‑8‑7. 4) Recuento de puntos al final de la mano: se suman los valores de las cartas capturadas (A = 11, 10 = 10, K = 4, Q = 3, J = 2, resto = 0) más los puntos de las combinaciones declaradas. 5) Se añaden los puntos de la última baza si la variante lo contempla. 6) El jugador que alcance o supere 501 puntos primero gana la partida. Condición de fin: primer jugador que llegue a 501 puntos.\nVariante y reglas investigadas para este paso. Fuentes: https://www.pagat.com/jass/bela.html ; https://www.edgepedia.org/bela ; https://igre.games/en/bela. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "bela",
+        "aliases": [
+          "Bela",
+          "Clobyosh"
+        ],
+        "sources": [
+          "https://www.pagat.com/jass/bela.html",
+          "https://www.edgepedia.org/bela",
+          "https://igre.games/en/bela"
+        ]
+      }
+    },
+    {
+      "id": "cego",
+      "unitId": "juegos-del-mundo",
+      "topicId": "cego",
+      "title": "Cego",
+      "objective": "Como declarador, obtener al menos 36 puntos de carta (más de la mitad de los 70 disponibles) para ganar la partida contra los tres defensores.",
+      "brief": "Jugadores: 4. Baraja: juego de tarot de 54 cartas (22 triunfos y cuatro palos de 8 cartas cada uno). No se excluyen cartas específicas. Preparación: el repartidor coloca los 10 primeros cartas del mazo boca abajo en el centro (el \"cego\" o \"blind\"). Luego reparte 11 cartas a cada jugador en una sola tanda. Fase de subasta: los jugadores pujan por contratos (por ejemplo, Solo o Cego). El mejor postor se convierte en declarador y juega solo contra los tres defensores; la única excepción es la partida \"Räuber\" donde no hay alianzas. Fase de juego: se juega anti‑horaria; el declarador lidera el primer truco. Los jugadores deben seguir el palo liderado si pueden, o jugar un triunfo si no pueden seguir. El orden de los triunfos y de los palos sigue la jerarquía tradicional del tarot. Fase de recuento: se cuentan los puntos de carta en los trucos ganados. Cada carta tiene valor según el sistema de puntuación de tarot (puntos agrupados en paquetes de tres y restando 2 puntos por paquete). El total de puntos en la partida es 70. El declarador suma los puntos de sus trucos más los 10 puntos del cego; los defensores suman los puntos de los trucos que ganan. Condición de victoria: el declarador necesita al menos 36 puntos para ganar; si no logra ningún truco, pierde automáticamente. Si el declarador alcanza los 36 puntos, gana la mano; la partida continúa hasta que se alcance el número de manos acordado o se cumpla otro criterio de fin establecido por los jugadores.\nVariante y reglas investigadas para este paso. Fuentes: https://en.wikipedia.org/wiki/Cego ; https://www.pagat.com/tarot/cego.html ; https://www.pagat.com//tarot/cego.html. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "cego",
+        "aliases": [
+          "Cego"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Cego",
+          "https://www.pagat.com/tarot/cego.html",
+          "https://www.pagat.com//tarot/cego.html"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Se revisaron las fuentes indexadas y se identificaron dos juegos de naipes tradicionales completos que pueden enseñarse sin recurrir a material externo. Bela, descrito en los artículos de Pagat (índices 0‑2), es un juego de dos jugadores con una baraja de 32 cartas (2‑6 eliminados), que combina melds y captura de trucos y se gana al alcanzar 501 puntos. Cego, documentado en Wikipedia y Pagat (índices 3‑5), es un juego de cuatro jugadores con una baraja de tarot (54 cartas) donde un solo jugador, tras una subasta, compite contra los tres defensores y gana al conseguir al menos 36 de los 70 puntos de carta disponibles. Ambos juegos cumplen con los criterios de ser tradicionales, sin versiones menores ni variantes menores, y cuentan con reglas completas en sus fuentes.",
+    "sources": [
+      {
+        "title": "Clobyosh / Bela - card game rules",
+        "url": "https://www.pagat.com/jass/bela.html"
+      },
+      {
+        "title": "Bela — Edgepedia",
+        "url": "https://www.edgepedia.org/bela"
+      },
+      {
+        "title": "Bela Online | GAMES.games",
+        "url": "https://igre.games/en/bela"
+      },
+      {
+        "title": "Cego",
+        "url": "https://en.wikipedia.org/wiki/Cego"
+      },
+      {
+        "title": "Cego - card game rules",
+        "url": "https://www.pagat.com/tarot/cego.html"
+      },
+      {
+        "title": "Cego - card game rules",
+        "url": "https://www.pagat.com//tarot/cego.html"
+      }
+    ]
+  }
+}
