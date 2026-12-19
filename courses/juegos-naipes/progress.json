@@ -3,7 +3,7 @@
   "startStepId": "brisca",
   "learnerContext": "Conoce truco, conga, canasta, rummy y Escoba. Reconoce términos de naipes, pero pide una explicación breve adaptada a cada juego. Quiere un juego diferente por día de cualquier país, empezando por los conocidos y accesibles. Sin solitarios, casino ni apuestas monetarias. Este recorrido nuevo comienza con Brisca; no asumir partidas, prácticas ni lecciones realizadas.",
   "cursor": {
-    "lastLessonId": "83f9da65-d9ff-4623-8610-3b4c76f917a0",
-    "nextStepId": "ronda"
+    "lastLessonId": "a3c4a362-11f4-4e68-87d7-c60b144f6e13",
+    "nextStepId": "sevens"
   }
 }
