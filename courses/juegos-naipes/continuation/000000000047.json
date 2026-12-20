@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "cego",
+  "generatedAt": "2026-12-20T09:07:51.844Z",
+  "steps": [
+    {
+      "id": "rams",
+      "unitId": "juegos-del-mundo",
+      "topicId": "rams",
+      "title": "Rams",
+      "objective": "Ser el primer jugador en quedarse sin contadores o, alternativamente, evitar ser el último con contadores al final de la partida.",
+      "brief": "Jugadores: 3‑6. Baraja: 32 cartas francesas (A K Q J 10 9 8 7) sin comodines. No se excluyen cartas. Preparación: Cada jugador recibe 5 cartas en dos lotes (3 y 2) y se coloca una carta volteada como trunfo; queda una mano extra (la \"viuda\") boca abajo. El dealer puede tomar la carta de trunfo y descartar una carta indeseada. Turno de apuesta: empezando por el jugador a la izquierda del dealer, cada uno anuncia si pasa (descarta su mano) o juega, comprometiéndose a ganar al menos una baza; el primer jugador que lo desee puede tomar la viuda antes de apostar. Juego: al menos dos jugadores deben estar activos. El jugador a la izquierda del dealer lidera la primera baza; se sigue el palo obligatoriamente y se debe superar la carta más alta de la baza si es posible (Stechzwang). No hay obligacón de cortar salvo que no se pueda seguir el palo. Cada baza ganada otorga al ganador un contador; los que no ganan ninguna baza reciben cinco contadores adicionales. Puntuación: al ganar una baza se recibe un contador; al no ganar ninguna se añaden cinco. Fin de partida: el jugador que se queda sin contadores es el ganador (o el último con contadores es el perdedor, según la variante elegida).\nVariante y reglas investigadas para este paso. Fuentes: https://en.wikipedia.org/wiki/Rams_(card_game). Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "rams",
+        "aliases": [
+          "Rams (German)",
+          "Rams (card game)"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rams_(card_game)"
+        ]
+      }
+    },
+    {
+      "id": "ramsen",
+      "unitId": "juegos-del-mundo",
+      "topicId": "ramsen",
+      "title": "Ramsen",
+      "objective": "Ser el primero en completar dos cruces de puntuación mediante la captura de bazas, evitando quedarse sin trucos.",
+      "brief": "Jugadores: 3‑5. Baraja: 32 cartas (A K Q J 10 9 8 7) sin comodines. Preparación: Cada jugador recibe una mano de 5 cartas y se revela una carta de trunfo. Los jugadores pueden pasar o anunciar \"jugar\"; quien haya tomado la viuda debe jugar. Juego: el forehand lidera la primera baza; si ha pasado, el siguiente jugador activo lidera. Obligación de seguir el palo (Farbzwang), obligar a cortar (Trumpfzwang) y obligar a superar la carta más alta si es posible (Stechzwang). Quien no pueda seguir ni cortar puede jugar cualquier carta. Cada baza ganada se marca en una de las ramas de una cruz dibujada para el jugador; la quinta baza completa la cruz. El primer jugador que complete dos cruces gana. Quien no gane ninguna baza recibe una cruz extra como penalización.\nVariante y reglas investigadas para este paso. Fuentes: https://en.wikipedia.org/wiki/Ramsen_(card_game). Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "ramsen",
+        "aliases": [
+          "Ramsen (Austrian)"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ramsen_(card_game)"
+        ]
+      }
+    },
+    {
+      "id": "knektpass",
+      "unitId": "juegos-del-mundo",
+      "topicId": "knektpass",
+      "title": "Knektpass",
+      "objective": "Reducir la propia puntuación a cero ganando bazas o, en caso de jugar solo, deducir cinco puntos de su cuenta.",
+      "brief": "Jugadores: 2‑6. Baraja: 52 cartas internacionales sin jokers; los cuatro Jacks actúan como triunfos permanentes superiores a cualquier otra carta. Preparación: Se reparte una mano (número de cartas no especificado en el fragmento) y el dealer puede intercambiar con la carta de trunfo volteada. El forehand anuncia si juega o pasa; los demás siguen en sentido horario. Los jugadores que elijan jugar pueden descartar cualquier número de cartas y robar la misma cantidad del talón, pudiendo repetirse hasta tres rondas de intercambio. Juego: al menos dos jugadores deben jugar. El forehand lidera; los demás deben seguir el palo y sobrepasar la carta más alta si pueden. Los Jacks son triunfos incondicionales y no pueden ser superados. Si todos pasan, se reparten de nuevo; si sólo un jugador juega, gana inmediatamente y resta 5 puntos a su cuenta. Puntuación: cada baza ganada reduce la cuenta del jugador; no ganar ninguna baza añade una cruz de penalización. Fin de partida: el primer jugador que llegue a cero puntos es el ganador.\nVariante y reglas investigadas para este paso. Fuentes: https://en.wikipedia.org/wiki/Knektpass. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "knektpass",
+        "aliases": [
+          "Knektpass",
+          "Knekt-Pass",
+          "Rams (Swedish)"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Knektpass"
+        ]
+      }
+    },
+    {
+      "id": "moska",
+      "unitId": "juegos-del-mundo",
+      "topicId": "moska",
+      "title": "Moska",
+      "objective": "Deshacerse de todas las cartas; el último jugador que todavía tenga cartas es el perdedor.",
+      "brief": "Jugadores: 4‑6 (también posible con 3, pero menos interesante). Baraja: 52 cartas internacionales sin jokers. No se excluyen cartas. Preparación: Cada jugador recibe 6 cartas; la siguiente carta se coloca boca arriba como indicador de trunfo y el resto del mazo se apila cruzado encima, manteniendo visible el indicador. El jugador que pierde la mano anterior reparte. Juego: el forehand lidera la primera baza; los jugadores deben seguir el palo y, si no pueden, pueden cortar con cualquier carta de triunfo. Se pueden jugar cartas de ataque y defensa según la mecánica de “baza” típica; el texto especifica que los jugadores pueden intercambiar el 2 de triunfos por la carta de indicador mientras aún esté en la mesa. Después de cada baza, los jugadores repueblan su mano tomando del stock hasta volver a 6 cartas, hasta que el stock se agota. Cuando no quedan cartas en el stock, los jugadores continúan jugando sin reposición. Puntuación: no hay puntuación acumulada; el objetivo es quedar sin cartas. Fin de partida: el jugador que juegue su última carta deja de participar; el último jugador que aún tenga cartas al final es el perdedor y reparte la siguiente partida.\nVariante y reglas investigadas para este paso. Fuentes: https://www.pagat.com/beating/moska.html ; https://www.edgepedia.org/moska. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "moska",
+        "aliases": [
+          "Moska",
+          "Moská"
+        ],
+        "sources": [
+          "https://www.pagat.com/beating/moska.html",
+          "https://www.edgepedia.org/moska"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Se revisaron los seis documentos indexados y se identificaron cuatro juegos tradicionales de naipes que cumplen con los criterios de documentación completa. Rams (Ramsen, Knektpass) son variantes de un mismo grupo de juegos de bazas donde los jugadores apuestan si ganarán al menos una baza y pueden intercambiar cartas con el mazo. Cada variante está descrita en su propio artículo y ofrece reglas completas de reparto, juego y puntuación. Moska, por otro lado, es un juego de deshacerse de todas las cartas (shedding) con objetivo de evitar ser el último con cartas; el texto de pagat.com y Edgepedia proveen una descripción exhaustiva del reparto, la fase de juego, la reposición de la mano y la condición de fin. No se encontró información suficiente para otros juegos dentro del conjunto de fuentes, por lo que se limitaron a estas cuatro opciones.",
+    "sources": [
+      {
+        "title": "Rams (card game)",
+        "url": "https://en.wikipedia.org/wiki/Rams_(card_game)"
+      },
+      {
+        "title": "Ramsen (card game)",
+        "url": "https://en.wikipedia.org/wiki/Ramsen_(card_game)"
+      },
+      {
+        "title": "Knektpass",
+        "url": "https://en.wikipedia.org/wiki/Knektpass"
+      },
+      {
+        "title": "Moska - card game rules",
+        "url": "https://www.pagat.com/beating/moska.html"
+      },
+      {
+        "title": "How to Play & Game Rules – MOSAYK.COM",
+        "url": "https://mosayk.com/pages/game-rules"
+      },
+      {
+        "title": "Moska — Edgepedia",
+        "url": "https://www.edgepedia.org/moska"
+      }
+    ]
+  }
+}
