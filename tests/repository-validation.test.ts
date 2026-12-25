@@ -48,7 +48,7 @@ type CourseFixtureOptions = {
   schedule?: "manual" | "weekdays" | "weekly";
   scheduleStartDate?: string;
   additionalSteps?: number;
-  expository?: boolean;
+  lessonFormat?: "guided" | "expository" | "default";
 };
 
 async function createCourse(
@@ -57,6 +57,7 @@ async function createCourse(
   options: CourseFixtureOptions = {},
 ): Promise<void> {
   const directory = path.join(root, "courses", slug);
+  const lessonFormat = options.lessonFormat ?? "guided";
   await mkdir(path.join(directory, "lessons"), { recursive: true });
   await writeFile(
     path.join(directory, "course.yml"),
@@ -73,7 +74,7 @@ schedule:
 ${options.schedule === undefined || options.schedule === "manual" ? "" : `  startDate: ${options.scheduleStartDate ?? "2026-09-23"}\n`}
 ${options.schedule === "weekly" ? "  days: [monday, tuesday, wednesday, thursday, friday, saturday, sunday]\n" : ""}feed: true
 teaching:
-${options.expository ? "  lessonFormat: expository\n" : ""}  audience: Alumno de prueba
+${lessonFormat === "default" ? "" : `  lessonFormat: ${lessonFormat}\n`}  audience: Alumno de prueba
   instructions: Explicar con claridad y ejemplos concretos.
 `,
   );
@@ -437,7 +438,7 @@ describe("recuperación de entregas diarias", () => {
 
   test("publica la ilustración editorial en el RSS y la web", async () => {
     const root = await createRoot();
-    await createCourse(root, "historia-diseno", { status: "active", schedule: "weekly", expository: true });
+    await createCourse(root, "historia-diseno", { status: "active", schedule: "weekly", lessonFormat: "expository" });
     const syllabusPath = path.join(root, "courses", "historia-diseno", "syllabus.md");
     const syllabus = await readFile(syllabusPath, "utf8");
     const imageFields = `
@@ -482,10 +483,10 @@ describe("recuperación de entregas diarias", () => {
     }
   });
 
-  test("genera, amplía y publica la siguiente lección de Filosofía en formato expositivo", async () => {
+  test("genera, amplía y publica una nueva lección expositiva por defecto junto al historial", async () => {
     const root = await createRoot();
     await createCourse(root, "historia-filosofia", {
-      status: "active", schedule: "weekly", scheduleStartDate: "2026-09-25", lesson: true, expository: true,
+      status: "active", schedule: "weekly", scheduleStartDate: "2026-09-25", lesson: true, lessonFormat: "default",
     });
     const oldLesson = path.join(root, "courses", "historia-filosofia", "lessons", "001-introduccion.md");
     const oldSource = await readFile(oldLesson, "utf8");
@@ -515,9 +516,9 @@ describe("recuperación de entregas diarias", () => {
     vi.useRealTimers();
 
     expect(requests).toHaveLength(2);
-    expect(requests[0]).toContain("cuerpo de «Contexto histórico y conceptual»");
-    expect(requests[0]).toContain("Escribe un artículo académico");
-    expect(requests[0]).toContain("Integra los ejemplos ya resueltos");
+    expect(requests[0]).toContain("cuerpo de «Contexto y fundamentos»");
+    expect(requests[0]).toContain("capítulo de nivel universitario introductorio");
+    expect(requests[0]).toContain("Integra ejemplos completamente resueltos");
     expect(requests[1]).toContain("Amplía esa misma lección");
     expect(requests.every((request) => !/## (Práctica|Comprobaciones)/u.test(request))).toBe(true);
 

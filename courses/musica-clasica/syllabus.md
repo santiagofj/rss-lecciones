@@ -114,7 +114,7 @@ steps:
     topicId: "integracion-vocabulario"
     title: "Construir un mapa de escucha más preciso"
     objective: "Relacionar pulso, frase, textura y tensión con señales audibles."
-    brief: "Volver al primer movimiento de Mozart K. 525 con una pregunta por pasada; comparar mapas sin suponer que los ejercicios anteriores se realizaron. Continuidad: el siguiente paso es «Seguir distintas funciones de las cuerdas»."
+    brief: "Volver al primer movimiento de Mozart K. 525 y comparar cómo se describe su recorrido al atender a la forma, el contraste temático o la textura. Continuidad: el siguiente paso es «Seguir distintas funciones de las cuerdas»."
   - id: "cuerdas-funciones"
     unitId: "instrumentos-conjuntos"
     topicId: "cuerdas-funciones"
@@ -126,7 +126,7 @@ steps:
     topicId: "maderas-dialogo"
     title: "Escuchar el diálogo de las maderas"
     objective: "Reconocer cambios de color y relevo melódico."
-    brief: "Usar el segundo movimiento de la Sinfonía número 9 de Dvorak; relacionar cada entrada con la textura sin convertir la práctica en adivinar instrumentos. Continuidad: el siguiente paso es «Situar metales y percusión»."
+    brief: "Usar el segundo movimiento de la Sinfonía número 9 de Dvorak; relacionar cada entrada de las maderas con su función dentro de la textura. Continuidad: el siguiente paso es «Situar metales y percusión»."
   - id: "metales-percusion"
     unitId: "instrumentos-conjuntos"
     topicId: "metales-percusion"
@@ -515,7 +515,7 @@ steps:
     unitId: "siglos-veinte-veintiuno"
     topicId: "integracion-musica-reciente"
     title: "Abordar una obra contemporánea desconocida"
-    objective: "Construir preguntas de escucha antes de emitir una valoración."
+    objective: "Relacionar forma, timbre y contexto en el análisis de una obra contemporánea."
     brief: "Usar Entr'acte de Caroline Shaw; comparar recursos reconocidos y extraños y recuperar forma, timbre y contexto sin imponer una lectura única. Continuidad: el siguiente paso es «Comparar dos decisiones de tempo»."
   - id: "comparar-tempo"
     unitId: "interpretacion-grabacion"
@@ -600,4 +600,4 @@ Las lecciones 1–14 forman el bloque inicial ya publicado. El curso completo co
 | 87–91 | Interpretación y grabación |
 | 92–95 | Escuchar obras completas con autonomía |
 
-Cada paso combina explicación, ejemplo y práctica verificable. Los repasos conectan conceptos anteriores; publicar no acredita que el alumno los haya dominado.
+Cada entrega expone conceptos y desarrolla ejemplos de escucha comentados. Las integraciones conectan criterios de análisis de distintos bloques.

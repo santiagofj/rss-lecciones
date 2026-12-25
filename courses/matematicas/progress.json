@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "startStepId": "naturales-y-sucesor",
+  "learnerContext": "El curso comienza por los fundamentos. Construir cada concepto desde las definiciones necesarias y desarrollar la teoría con demostraciones y ejemplos resueltos.",
+  "cursor": {
+    "lastLessonId": "2d8ced02-85cd-4ebd-8864-1ea9214985e5",
+    "nextStepId": "lenguaje-y-demostracion"
+  }
+}

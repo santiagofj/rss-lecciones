@@ -1,7 +1,11 @@
 import type { LoadedCourse, Lesson, LessonFormat } from "../courses/types.js";
 
 export const LESSON_PROMPT_VERSION = "v5";
-export const EXPOSITORY_PROMPT_VERSION = "v6";
+export const EXPOSITORY_PROMPT_VERSION = "v7";
+
+export function lessonFormatFor(course: LoadedCourse): LessonFormat {
+  return course.config.teaching.lessonFormat ?? "expository";
+}
 
 export const lessonSections = {
   guided: {
@@ -12,7 +16,7 @@ export const lessonSections = {
     closing: "Cierre",
   },
   expository: {
-    context: "Contexto histórico y conceptual",
+    context: "Contexto y fundamentos",
     development: "Desarrollo",
     closing: "Cierre",
   },
@@ -31,16 +35,16 @@ const formatInstructions = {
 
 Extensión orientativa: entre 1000 y 1500 palabras. Desarrolla el contenido sin relleno y completa todas las secciones. Una lección de menos de 900 palabras se rechazará.
 Distribuye la extensión aproximadamente así: 100–150 palabras en "Por qué ahora", 450–600 en "Explicación y ejemplo", 250–350 en "Práctica", 100–150 en "Comprobaciones" y 80–120 en "Cierre". Profundiza el ejemplo y la tarea de escucha o aplicación cuando el tema parezca breve; no repitas ideas para alcanzar la longitud.`,
-  expository: `Escribe un artículo académico en prosa continua. En "Contexto histórico y conceptual", ubica el problema y presenta los antecedentes necesarios. En "Desarrollo", define los conceptos, reconstruye los argumentos y explica sus premisas e implicaciones. Distingue la exposición de la interpretación y la crítica. Identifica las obras primarias relevantes y explica las objeciones o discrepancias que ayuden a comprender el tema. Usa subtítulos de nivel 3 dentro de "Desarrollo" cuando ayuden a organizarlo. En "Cierre", sintetiza el aporte del tema y su relación con el recorrido.
+  expository: `Escribe un capítulo de nivel universitario introductorio, en prosa continua y con el rigor propio de la disciplina. Explica los prerrequisitos al introducirlos. En "Contexto y fundamentos", plantea el problema y presenta las ideas o antecedentes necesarios. En "Desarrollo", define los conceptos con precisión, explicita las hipótesis, justifica los resultados y explica sus alcances. Según el tema, desarrolla demostraciones, analiza fuentes o reconstruye argumentos. Distingue los resultados, la evidencia y la interpretación cuando corresponda. Usa subtítulos de nivel 3 dentro de "Desarrollo" cuando ayuden a organizarlo. En "Cierre", sintetiza la relación del concepto con el recorrido.
 
-Integra los ejemplos ya resueltos en la explicación. Excluye las consignas, los ejercicios, los cuestionarios, las comprobaciones y las preguntas dirigidas al lector para evaluarlo. Puedes formular preguntas filosóficas como parte del argumento y explicar cómo las abordan las obras o autores tratados.
+Integra ejemplos completamente resueltos y comenta el razonamiento de cada paso. Dedica el espacio a la teoría, sus justificaciones y los ejemplos. Excluye las consignas, las prácticas, los ejercicios propuestos, los cuestionarios, las comprobaciones, las autoevaluaciones y las preguntas dirigidas al lector. Si un objetivo del temario describe una actividad, desarrolla el caso completo en el texto y explica qué permite comprender.
 
 Extensión orientativa: entre 1000 y 1500 palabras. Desarrolla el contenido sin relleno y completa todas las secciones. Una lección de menos de 900 palabras se rechazará. Dedica la mayor parte del texto al desarrollo y amplía los argumentos o ejemplos cuando el tema parezca breve.`,
 } satisfies Record<LessonFormat, string>;
 
 export function buildLessonPrompt(input: PromptInput): string {
   const { course, step, recentLessons } = input;
-  const format = course.config.teaching.lessonFormat ?? "guided";
+  const format = lessonFormatFor(course);
   const sections = Object.entries(lessonSections[format])
     .map(([key, heading]) => `- ${key}: cuerpo de «${heading}».`)
     .join("\n");

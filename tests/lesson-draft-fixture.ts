@@ -23,7 +23,7 @@ export function completeLessonMarkdown(): string {
 
 export function expositoryLessonMarkdown(developmentParagraphs = 50): string {
   return [
-    "## Contexto histórico y conceptual",
+    "## Contexto y fundamentos",
     "El problema se sitúa en el debate sobre la relación entre saber y poder.",
     "## Desarrollo",
     "### El ejercicio del poder",

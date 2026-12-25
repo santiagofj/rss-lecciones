@@ -10,7 +10,7 @@ const rawLessonDraftSchema = z.object({
   markdown: z.string(),
 });
 
-const assessmentHeading = /^ {0,3}#{1,6}[ \t]+(?:práctica(?: guiada)?|ejercicios?(?: de (?:repaso|aplicación))?|comprobaciones?|cuestionario|(?:auto)?evaluación|examen|preguntas (?:de (?:comprensión|control|evaluación|repaso)|para el lector))[ \t#:]*$/imu;
+const assessmentHeading = /^ {0,3}#{1,6}[ \t]+(?:prácticas?(?: guiadas?)?|ejercicios?(?: propuestos?| de (?:repaso|aplicación))?|problemas? propuestos?|comprobaciones?|cuestionarios?|(?:auto)?evaluación|examen|preguntas(?: de (?:comprensión|control|evaluación|examen|repaso)| para el lector)?)(?:[ \t]*[:–—][^\n]*)?[ \t#]*$/imu;
 const completionMarker = "[[FIN_LECCION]]";
 const minimumLessonWords = 900;
 

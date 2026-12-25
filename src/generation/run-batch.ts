@@ -4,7 +4,7 @@ import { saveCourseExtension, type CourseExtension } from "../courses/extensions
 import { generateCourseExtension, type ExtensionInput } from "../planning/continue-card-games.js";
 import { GroqClient } from "./groq.js";
 import { generateWithGroq, type GenerateLessonOptions, type LessonDraft } from "./lesson-draft.js";
-import { buildLessonPrompt } from "./prompt.js";
+import { buildLessonPrompt, lessonFormatFor } from "./prompt.js";
 import { planGenerationTasks, planScheduledTasks, type GenerationRequest, type GenerationTask } from "./selection.js";
 import { writePreparedLesson } from "./write-lesson.js";
 
@@ -96,7 +96,7 @@ export async function runGenerationBatch(options: BatchOptions): Promise<BatchRe
       draft = await generateDraft({
         client,
         prompt,
-        lessonFormat: course.config.teaching.lessonFormat ?? "guided",
+        lessonFormat: lessonFormatFor(course),
       });
     } catch (error: unknown) {
       const message = error instanceof Error ? error.message : "Error desconocido de generación";

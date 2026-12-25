@@ -53,7 +53,7 @@ steps:
     unitId: usos
     topicId: prompts-y-ejemplos
     title: "Prompts con objetivo, restricciones y ejemplos"
-    objective: "Redactar una consigna con una salida verificable y mejorarla a partir de un error concreto."
+    objective: "Explicar cómo el objetivo, los límites y los ejemplos de un prompt afectan una salida verificable."
     brief: "Transformar un pedido vago de resumen en una instrucción con propósito, texto de entrada, límites y un ejemplo. Mantener las restricciones que cambian el resultado. Comparar dos versiones con los mismos casos, incluido un dato ausente."
   - id: api-y-resultado-estructurado
     unitId: usos
@@ -149,4 +149,4 @@ steps:
 
 # IA, conceptos y usos
 
-Recorrido diario de 24 pasos. Empieza por mecanismos que aparecen en herramientas conocidas y termina con la evaluación de un asistente en una tarea concreta. Cada entrega incorpora una práctica y dos comprobaciones. Los ejercicios de cierre integran lo aprendido en cada bloque.
+Recorrido diario de 24 pasos. Empieza por mecanismos que aparecen en herramientas conocidas y termina con el análisis de un asistente en una tarea concreta. Las entregas exponen los conceptos con casos resueltos y las integraciones conectan los contenidos de cada bloque.

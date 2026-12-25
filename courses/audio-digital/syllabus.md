@@ -252,7 +252,7 @@ steps:
     topicId: "coma-flotante-audio"
     title: "Entender el margen de procesamiento"
     objective: "Distinguir representación interna de límites de entrada y salida."
-    brief: "Trazar una cadena genérica en coma flotante. Usar una muestra normalizada de 0,8 y ganancia 1,5, con resultado interno 1,2. Contrastar aplicar una atenuación de 0,5 antes de una salida PCM entera que satura a ±1 (queda 0,6) con aplicarla después de saturar (queda 0,5). Superar la unidad en coma flotante no implica recorte: la pérdida ocurre en la primera etapa que satura. En este paso, limitar la práctica a reproducir los cálculos en papel o con una calculadora. Omitir mediciones y procedimientos de Roon, foobar2000 y otros reproductores. Continuidad: el siguiente paso es «Leer un ecualizador paramétrico»."
+    brief: "Trazar una cadena genérica en coma flotante. Usar una muestra normalizada de 0,8 y ganancia 1,5, con resultado interno 1,2. Contrastar aplicar una atenuación de 0,5 antes de una salida PCM entera que satura a ±1 (queda 0,6) con aplicarla después de saturar (queda 0,5). Superar la unidad en coma flotante no implica recorte: la pérdida ocurre en la primera etapa que satura. Desarrollar los cálculos completos. Omitir mediciones y procedimientos de Roon, foobar2000 y otros reproductores. Continuidad: el siguiente paso es «Leer un ecualizador paramétrico»."
   - id: "ecualizacion-parametros"
     unitId: "procesamiento-senal"
     topicId: "ecualizacion-parametros"
@@ -544,4 +544,4 @@ Las lecciones 1–14 forman el bloque inicial ya publicado. El curso completo co
 | 78–82 | Sistema y entorno de escucha |
 | 83–86 | Integración final |
 
-Cada paso combina explicación, ejemplo y práctica verificable. Los repasos conectan conceptos anteriores; publicar no acredita que el alumno los haya dominado.
+Cada entrega desarrolla la teoría y analiza casos resueltos. Las integraciones conectan conceptos de distintos bloques.

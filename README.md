@@ -12,10 +12,13 @@ Este repositorio genera cursos personales con Groq y los publica como páginas H
 | Historia del diseño | 18 | Movimientos y estilos, con una pieza ilustrada en cada lección. |
 | Historia de la filosofía | 63 | Recorrido histórico de problemas y argumentos. |
 | IA, conceptos y usos | 24 | Fundamentos, modelos de lenguaje, multimodalidad, RAG, herramientas, agentes y evaluación. |
+| Matemáticas | 46 | Fundamentos, funciones, geometría, matrices y álgebra lineal, cálculo, probabilidad y estadística. |
 | Música clásica desde cero | 95 | Lenguaje, instrumentos, formas, historia, repertorio e interpretación. |
 | Un juego de naipes por día | Abierto; 15 juegos iniciales | Juegos de distintas tradiciones, sin solitarios ni casino; comienza con Brisca. |
 
 Cada curso mantiene su temario, progreso y lecciones dentro de `courses/<slug>/`. Publicar una lección avanza automáticamente el cursor al siguiente paso. Una corrección posterior puede editar el mismo archivo para conservar su identificador y su URL.
+
+Las nuevas entregas de todos los cursos siguen el formato expositivo de nivel universitario introductorio. Desarrollan teoría, razonamientos y ejemplos resueltos dentro del texto, sin prácticas, consignas ni preguntas de examen. Matemáticas comienza con los números naturales y el principio de inducción y se incorpora al calendario diario habitual.
 
 La [ampliación aprobada](.spec/lecciones-rss/complete-curricula.spec.md) conserva las primeras 14 lecciones de Audio, Full Stack y Música y añade módulos con prácticas, repasos e integración. El [mapa de cobertura](.spec/lecciones-rss/complete-curricula-coverage.md) enumera las futuras lecciones y sus objetivos. Los totales describen el temario disponible, no cuántas lecciones se han publicado ni qué conocimientos domina el alumno. Los cursos finitos se detienen al terminar sus pasos.
 
@@ -63,6 +66,7 @@ Después de activar GitHub Pages:
 - `https://santiagofj.github.io/rss-lecciones/historia-diseno/feed.xml`
 - `https://santiagofj.github.io/rss-lecciones/historia-filosofia/feed.xml`
 - `https://santiagofj.github.io/rss-lecciones/ia-conceptos-y-usos/feed.xml`
+- `https://santiagofj.github.io/rss-lecciones/matematicas/feed.xml`
 - `https://santiagofj.github.io/rss-lecciones/musica-clasica/feed.xml`
 - `https://santiagofj.github.io/rss-lecciones/juegos-naipes/feed.xml` (disponible después del primer despliegue que incluya el curso)
 

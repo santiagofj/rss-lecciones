@@ -5,7 +5,7 @@ import path from "node:path";
 import { stringify as stringifyYaml } from "yaml";
 
 import type { LessonDraft } from "./lesson-draft.js";
-import { EXPOSITORY_PROMPT_VERSION, LESSON_PROMPT_VERSION } from "./prompt.js";
+import { EXPOSITORY_PROMPT_VERSION, LESSON_PROMPT_VERSION, lessonFormatFor } from "./prompt.js";
 import type { LoadedCourse, Progress, SiteConfig } from "../courses/types.js";
 
 type PreparedLesson = {
@@ -45,7 +45,7 @@ export async function writePreparedLesson(
     ...(step.illustration === undefined ? {} : { illustration: step.illustration }),
     generation: {
       model: site.generation.model,
-      promptVersion: course.config.teaching.lessonFormat === "expository"
+      promptVersion: lessonFormatFor(course) === "expository"
         ? EXPOSITORY_PROMPT_VERSION
         : LESSON_PROMPT_VERSION,
       contextHash: createHash("sha256").update(prompt).digest("hex"),

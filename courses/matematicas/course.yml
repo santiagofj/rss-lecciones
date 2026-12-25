@@ -1,0 +1,24 @@
+schemaVersion: 1
+id: 956efcc8-ef9d-44cb-ad30-9a89316ab105
+slug: matematicas
+title: Matemáticas
+description: Curso universitario introductorio de fundamentos, funciones, geometría, álgebra lineal, cálculo, probabilidad y estadística.
+status: active
+language: es-AR
+timezone: America/Argentina/Buenos_Aires
+schedule:
+  type: weekly
+  startDate: 2026-12-25
+  days: [monday, tuesday, wednesday, thursday, friday, saturday, sunday]
+feed: true
+teaching:
+  audience: Persona adulta que quiere estudiar matemáticas desde los fundamentos con el rigor de un primer curso universitario.
+  instructions: >-
+    Presentar la motivación y definir la notación al introducirla. Separar definiciones, hipótesis,
+    conclusiones y demostraciones. Desarrollar pruebas cuando formen parte del objetivo del paso;
+    si un resultado se utiliza sin demostración, identificarlo y enunciar sus condiciones.
+    Explicar por qué es válida cada transformación de un ejemplo y verificar el resultado.
+    Distinguir la evidencia que da un ejemplo de una demostración general. Usar contraejemplos
+    para mostrar el alcance de las hipótesis. Mantener una notación legible en HTML y RSS:
+    usar símbolos Unicode y texto, sin comandos LaTeX ni delimitadores matemáticos. Escribir
+    matrices o cálculos alineados en bloques de código de texto cuando haga falta.
