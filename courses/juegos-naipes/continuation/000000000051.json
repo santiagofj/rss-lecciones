@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "moska",
+  "generatedAt": "2026-12-26T09:33:29.289Z",
+  "steps": [
+    {
+      "id": "bezique",
+      "unitId": "juegos-del-mundo",
+      "topicId": "bezique",
+      "title": "Bezique",
+      "objective": "Alcanzar 1 000 o 1 500 puntos combinando melds y ganando bazas con cartas de alto valor.",
+      "brief": "Jugadores: 2. Baraja: 2 mazos de 52 cartas, se eliminan los 2‑6, quedando 64 cartas (A,10,K,Q,J,9,8,7). Se baraja y se reparte 8 cartas a cada jugador; el resto forma el stock. Se voltea la primera carta del stock para determinar el palo triunfo. Preparación: se coloca el stock en el centro, se anota el palo triunfo. Secuencia de fases: 1) Fase preliminar (meld): después de cada baza el ganador puede declarar melds (p. ej., rondas, pinos, bezique) y anotar puntos. 2) Fase de juego (bazas): el no‑dealer lidera la primera baza; el seguidor puede jugar cualquier carta (no es obligatorio seguir palo). La carta más alta del palo liderado o la más alta de triunfo gana la baza; el ganador recoge la baza y lleva a cabo un meld opcional antes de robar una carta del stock. El juego continúa hasta agotar el stock; luego se juegan las últimas ocho bazas sin melds. Jugadas legales: cualquier carta puede ser jugada; los triunfos superan a cualquier carta del palo liderado. Puntuación: al final de cada mano se cuentan 10 puntos por cada as y diez capturados (brisques) y los puntos de los melds declarados; los puntos se suman al total del jugador. Fin del juego: el primer jugador que alcance el puntaje objetivo (1 000 o 1 500) gana; si el stock se agota sin alcanzar el objetivo, gana quien tenga mayor puntuación.\nVariante y reglas investigadas para este paso. Fuentes: https://officialgamerules.org?p=4500 ; https://whiteknucklecards.com/games/bezique.html ; https://www.britannica.com/topic/bezique. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "bezique",
+        "aliases": [
+          "Bezique",
+          "Binocle",
+          "Pinochle precursor"
+        ],
+        "sources": [
+          "https://officialgamerules.org?p=4500",
+          "https://whiteknucklecards.com/games/bezique.html",
+          "https://www.britannica.com/topic/bezique"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Se revisaron tres fuentes indexadas que describen el juego tradicional de naipes Bezique. La primera ofrece una guía completa de reglas, indicando que se juega con dos barajas de 52 cartas de las que se retiran los 2‑6, quedando un mazo de 64 cartas; se reparten 8 cartas a cada jugador y se forma un stock. La segunda fuente repite la composición del mazo y detalla la fase preliminar de melds y la fase de juego de bazas, estableciendo que el objetivo es alcanzar 1 000‑1 500 puntos. La tercera, de Britannica, confirma la mecánica de trucos y melds, la jerarquía de cartas (A > 10 > K > Q > J > 9 > 8 > 7), la determinación del palo triunfo y la puntuación de aces y dieces (brisques). Todas las fuentes coinciden en los pasos de preparación, desarrollo y final del juego, permitiendo describir una variante completa y canónica. No se hallaron fuentes adicionales que justifiquen otras variantes, por lo que se seleccionó la versión más extendida (Rubicon/64‑card).",
+    "sources": [
+      {
+        "title": "How to Play Bezique | Official Game Rules",
+        "url": "https://officialgamerules.org?p=4500"
+      },
+      {
+        "title": "Bezique, Rules of Card Games",
+        "url": "https://whiteknucklecards.com/games/bezique.html"
+      },
+      {
+        "title": "Bezique | Rules, Strategy & History | Britannica",
+        "url": "https://www.britannica.com/topic/bezique"
+      }
+    ]
+  }
+}

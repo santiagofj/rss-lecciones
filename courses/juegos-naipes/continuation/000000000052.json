@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "bezique",
+  "generatedAt": "2026-12-26T09:36:14.180Z",
+  "steps": [
+    {
+      "id": "doppelkopf",
+      "unitId": "juegos-del-mundo",
+      "topicId": "doppelkopf",
+      "title": "Doppelkopf",
+      "objective": "Accumulate at least 121 card‑point values in tricks to win the hand for your team or, if playing a solo contract, to reach 121 points alone.",
+      "brief": "Four players sit clockwise; a 48‑card deck is formed by using two copies of each Ace, Ten, King, Queen, Jack and Nine in the four suits. No cards are removed. The dealer shuffles and deals 12 cards to each player in batches of three, clockwise. The two Queen of clubs (the \"Elderly\") determine the two‑against‑two partnership: the holders of these queens form a team, unknown to others until the queens are played. Play proceeds clockwise; the player left of the dealer leads the first trick (or the soloist leads if a solo contract is declared). Players must follow suit if able; if they cannot, they may play any card. The trump suit consists of all Queens, all Jacks and all Diamonds, ordered (high to low) 10♥, Q♣, Q♠, Q♥, Q♦, J♣, J♠, J♥, J♦, A♦, 10♦, K♦, 9♦, followed by the non‑trump suits in their natural rank. The highest card of the led suit wins the trick unless a trump is played, in which case the highest trump wins. Card points are counted after each hand: Ace = 11, Ten = 10, King = 4, Queen = 3, Jack = 2; total points per hand are 240. The side (or solo player) that first reaches 121 points wins the hand; the opponent scores the remaining points. Optional announcements (e.g., “fox”, “Charlie”) modify game points but are not required for the basic rules.\nVariante y reglas investigadas para este paso. Fuentes: https://deckforged.com/card-games/doppelkopf ; https://whiteknucklecards.com/games/doppelkopf.html ; https://www.deck-of-cards.com/doppelkopf.html. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "doppelkopf",
+        "aliases": [
+          "Doppelkopf",
+          "Doppelkopf",
+          "German Doppelkopf"
+        ],
+        "sources": [
+          "https://deckforged.com/card-games/doppelkopf",
+          "https://whiteknucklecards.com/games/doppelkopf.html",
+          "https://www.deck-of-cards.com/doppelkopf.html"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Doppelkopf is a classic German trick‑taking game for four players that uses a doubled 24‑card deck (48 cards total). Partners are hidden and determined each round by the possession of the two Queen of clubs (the \"Elderly\"). The game is scored by counting card points in tricks, with a total of 240 points per hand; a side (or a solo player) wins by reaching at least 121 points. The rules, deck composition, dealing, trick‑play order, trump hierarchy, and scoring are documented in three indexed sources, providing a complete, self‑contained description of the game.",
+    "sources": [
+      {
+        "title": "How to Play Doppelkopf: Rules, Setup & Scoring | Deck Forged",
+        "url": "https://deckforged.com/card-games/doppelkopf"
+      },
+      {
+        "title": "Dopplekopf, Rules of Card Games",
+        "url": "https://whiteknucklecards.com/games/doppelkopf.html"
+      },
+      {
+        "title": "Doppelkopf",
+        "url": "https://www.deck-of-cards.com/doppelkopf.html"
+      }
+    ]
+  }
+}
