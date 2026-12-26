@@ -1,0 +1,23 @@
+schemaVersion: 1
+id: 17b636fd-71e3-4df4-8d87-9f17e431bcfd
+slug: rust
+title: Rust — Fundamentos y programación de sistemas
+description: Curso universitario introductorio sobre por qué se usa Rust, su modelo de memoria, tipos, concurrencia y criterios de adopción.
+status: active
+language: es-AR
+timezone: America/Argentina/Buenos_Aires
+schedule:
+  type: weekly
+  startDate: 2026-12-26
+  days: [monday, tuesday, wednesday, thursday, friday, saturday, sunday]
+feed: true
+teaching:
+  audience: Persona adulta con experiencia escribiendo código que quiere entender Rust desde sus fundamentos.
+  instructions: >-
+    Explicar qué problema motiva cada mecanismo y qué costo tiene. Presentar cada ejemplo de Rust 2024 como código
+    resuelto y explicar sus tipos, el efecto de cada operación y el resultado. Introducir los términos en español con
+    su nombre habitual en inglés cuando ayude a leer la documentación. Identificar explícitamente ejemplos rechazados
+    por diseño y explicar la propiedad que comprueba el compilador. Separar garantías del lenguaje de decisiones de
+    bibliotecas o de implementación y distinguir interés declarado en una encuesta de uso documentado.
+    Preferir ejemplos autocontenidos con la biblioteca estándar. Citar las fuentes proporcionadas cuando respalden
+    la explicación y evitar atribuir rendimiento o capacidades concretas a herramientas sin evidencia.

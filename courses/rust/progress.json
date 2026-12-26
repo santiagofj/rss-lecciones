@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "startStepId": "por-que-rust",
+  "learnerContext": "Conoce programación y quiere entender qué explica el interés por Rust. Priorizar propiedad, garantías y costos antes de la sintaxis exhaustiva. Usar ejemplos pequeños con aplicaciones reconocibles, incluido un catálogo de música ficticio.",
+  "cursor": {
+    "lastLessonId": "e08b893e-6064-407e-9459-1388852857c0",
+    "nextStepId": "cargo-y-ediciones"
+  }
+}

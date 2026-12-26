@@ -14,6 +14,7 @@ Este repositorio genera cursos personales con Groq y los publica como páginas H
 | IA, conceptos y usos | 24 | Fundamentos, modelos de lenguaje, multimodalidad, RAG, herramientas, agentes y evaluación. |
 | Matemáticas | 46 | Fundamentos, funciones, geometría, matrices y álgebra lineal, cálculo, probabilidad y estadística. |
 | Música clásica desde cero | 95 | Lenguaje, instrumentos, formas, historia, repertorio e interpretación. |
+| Rust — Fundamentos y programación de sistemas | 30 | Motivación, memoria, ownership, tipos, concurrencia y criterios de adopción. |
 | Un juego de naipes por día | Abierto; 15 juegos iniciales | Juegos de distintas tradiciones, sin solitarios ni casino; comienza con Brisca. |
 
 Cada curso mantiene su temario, progreso y lecciones dentro de `courses/<slug>/`. Publicar una lección avanza automáticamente el cursor al siguiente paso. Una corrección posterior puede editar el mismo archivo para conservar su identificador y su URL.
@@ -68,6 +69,7 @@ Después de activar GitHub Pages:
 - `https://santiagofj.github.io/rss-lecciones/ia-conceptos-y-usos/feed.xml`
 - `https://santiagofj.github.io/rss-lecciones/matematicas/feed.xml`
 - `https://santiagofj.github.io/rss-lecciones/musica-clasica/feed.xml`
+- `https://santiagofj.github.io/rss-lecciones/rust/feed.xml`
 - `https://santiagofj.github.io/rss-lecciones/juegos-naipes/feed.xml` (disponible después del primer despliegue que incluya el curso)
 
 ## Comandos de comprobación
