@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "doppelkopf",
+  "generatedAt": "2026-12-28T10:59:51.772Z",
+  "steps": [
+    {
+      "id": "manille",
+      "unitId": "juegos-del-mundo",
+      "topicId": "manille",
+      "title": "Manille",
+      "objective": "Ser la primera pareja que supere los 30 puntos en una mano sumando los valores de sus cartas ganadas.",
+      "brief": "Cuatro jugadores forman dos parejas. Se usa una baraja de 32 cartas (7‑A de cada palo). Cada jugador recibe ocho cartas. El repartidor anuncia el palo trunfo o \"sin trunfo\"; si es sin trunfo los puntos se duplican. El jugador a su izquierda inicia la primera baza; los demás deben seguir el palo si pueden, y si no, pueden triunfar con un trunfo o descartar obligatoriamente. Se juegan ocho bazas; el ganador de cada baza lidera la siguiente. Los valores de las cartas son 10 > A > K > Q > J > 9 > 8 > 7, y cada carta aporta puntos (A = 5, K = 4, Q = 3, J = 2, 10 = 1, demás = 0). Al final se suman los puntos de las ocho bazas; el total del mazo es 60. Cada pareja resta su puntaje de 60; la diferencia respecto a 30 constituye los puntos de la mano. Se repite hasta que una pareja alcanza la puntuación objetivo acordada (p.ej. 200 puntos).\nVariante y reglas investigadas para este paso. Fuentes: https://en.wikipedia.org/wiki/Malilla_(card_game) ; https://en.wikipedia.org/wiki/Manille ; https://www.catsatcards.com/Games/Manille.html. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "manille",
+        "aliases": [
+          "Manille",
+          "Manilla",
+          "Malilla"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Malilla_(card_game)",
+          "https://en.wikipedia.org/wiki/Manille",
+          "https://www.catsatcards.com/Games/Manille.html"
+        ]
+      }
+    },
+    {
+      "id": "twenty-five",
+      "unitId": "juegos-del-mundo",
+      "topicId": "twenty-five",
+      "title": "Twenty‑Five",
+      "objective": "Ser la primera pareja que alcance 25 puntos, obteniendo 5 puntos por cada baza ganada.",
+      "brief": "De 4 o 6 jugadores forman parejas sentadas alternadamente. Se utiliza una baraja estándar de 52 cartas sin excluir ninguna. Cada jugador recibe cinco cartas (reparto 3‑2). La siguiente carta del mazo se muestra para determinar el palo trunfo; el poseedor del as de trunfo puede robar esa carta antes del juego. El jugador a la izquierda del repartidor lleva la primera baza. Los jugadores deben seguir el palo si pueden; si no pueden, pueden jugar un trunfo o descartar. El orden de rango es especial: en el palo trunfo, el 5, el Jack y el As de corazones son los más altos; en los palos negros los 2 son altos y los 10 bajos. La baza la gana la carta de mayor rango, o el trunfo más alto si se jugó. El ganador de la baza anota 5 puntos y lidera la siguiente. El juego termina tan pronto como una pareja alcanza o supera los 25 puntos, sin necesidad de jugar todas las bazas restantes.\nVariante y reglas investigadas para este paso. Fuentes: https://cardrulesplus.com/games/twenty-five ; https://www.pagat.com/spoil5/25.html ; https://www.denexa.com?p=1898. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "twenty-five",
+        "aliases": [
+          "25",
+          "Twenty‑Five",
+          "Irish Forty‑Five"
+        ],
+        "sources": [
+          "https://cardrulesplus.com/games/twenty-five",
+          "https://www.pagat.com/spoil5/25.html",
+          "https://www.denexa.com?p=1898"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Se revisaron fuentes indexadas para dos juegos tradicionales de naipes. Manille es un juego de pareja de 4 jugadores con 32 cartas donde se reparten ocho cartas a cada uno, se elige un palo trunfo (o sin trunfo) y se juegan ocho bazas siguiendo el color y obligando al jugador a descartar si no puede seguir ni triunfar. Cada carta tiene valor de puntos y el total de la mano (60) se compara con 30; la pareja que supera 30 obtiene la diferencia como puntos y la partida continúa hasta que una pareja alcanza la puntuación objetivo. Twenty‑Five (también llamado 25) se juega con una baraja completa de 52 cartas, 4‑6 jugadores en parejas alternas, se reparten cinco cartas, se revela la carta superior para definir el trunfo y el poseedor del as de trunfo puede robarla. Cada baza vale cinco puntos y la primera pareja que acumula 25 puntos (cinco bazas) gana la partida. Ambas variantes están plenamente documentadas en los fragmentos citados y cumplen con los requisitos de una regla completa.",
+    "sources": [
+      {
+        "title": "Manille - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malilla_(card_game)"
+      },
+      {
+        "title": "Manille",
+        "url": "https://en.wikipedia.org/wiki/Manille"
+      },
+      {
+        "title": "How To Play Manille",
+        "url": "https://www.catsatcards.com/Games/Manille.html"
+      },
+      {
+        "title": "How to Play Twenty-Five | CardRules+",
+        "url": "https://cardrulesplus.com/games/twenty-five"
+      },
+      {
+        "title": "25, 55, 110, 220 - card game rules",
+        "url": "https://www.pagat.com/spoil5/25.html"
+      },
+      {
+        "title": "Twenty-Five | Denexa Games",
+        "url": "https://www.denexa.com?p=1898"
+      }
+    ]
+  }
+}
