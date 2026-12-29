@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "twenty-five",
+  "generatedAt": "2026-12-29T10:36:56.243Z",
+  "steps": [
+    {
+      "id": "barbu",
+      "unitId": "juegos-del-mundo",
+      "topicId": "barbu",
+      "title": "Barbu",
+      "objective": "Acumular la mayor cantidad de puntos evitando los contratos negativos y cumplir los requisitos de cada contrato.",
+      "brief": "Barbu se juega con cuatro jugadores sin parejas, usando una baraja francesa de 52 cartas sin jokers. Cada jugador recibe 13 cartas y el repartidor declara el contrato para esa mano; existen siete contratos diferentes (Sin bazas, Sin corazones, Sin reinas, Barbu – sin rey de corazones, etc.) que se rotan de forma que cada jugador sea declarador siete veces en una partida completa de 28 manos. La fase de reparto consiste en barajar, cortar y repartir 13 cartas a cada jugador. El juego se desarrolla en rondas de bazas, siguiendo el palo liderado y obligando a subir si es posible; en los contratos de evitación el objetivo es no ganar bazas o evitar ciertas cartas, mientras que en los contratos de captura se puntúan cartas específicas. Cada baza se gana con la carta más alta del palo liderado o con el triunfo si lo hay. Al final de la mano se anotan los puntos según el contrato (p. ej. −2 por cada baza en el contrato sin bazas, −6 por cada corazón en el contrato sin corazones, etc.). Tras completar las 28 manos se suman los puntos; el jugador con mayor puntuación total gana.\nVariante y reglas investigadas para este paso. Fuentes: https://en.wikipedia.org/wiki/Barbu_(game) ; https://en.wikipedia.org/wiki/Barbu_(card_game). Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "barbu",
+        "aliases": [
+          "Barbu",
+          "Barbou",
+          "Barbù"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Barbu_(game)",
+          "https://en.wikipedia.org/wiki/Barbu_(card_game)"
+        ]
+      }
+    },
+    {
+      "id": "konigrufen",
+      "unitId": "juegos-del-mundo",
+      "topicId": "konigrufen",
+      "title": "Königrufen",
+      "objective": "Obtener al menos 36 puntos de victoria mediante la captura de cartas y bonificaciones y vencer al equipo contrario.",
+      "brief": "Königrufen es un juego de bazas de la familia del tarot austríaco jugado por cuatro jugadores con una baraja de 54 cartas (32 cartas de los cuatro palos más 22 del tarot) o, según la variante pagat, con una baraja alemana de 32 cartas y un talón de seis cartas. Cada jugador recibe 12 cartas y se coloca un talón de seis cartas boca abajo. El jugador a la derecha del repartidor llama a una carta (por rango y palo); el poseedor de esa carta se convierte en su socio secreto. El contrato determina el número de puntos a alcanzar (generalmente 36 de 70) y puede incluir bonos por matrimonios (rey‑reina) o por tomar el último truco. El juego sigue en sentido antihorario; el jugador que lidera juega una carta y los demás deben seguir el palo si pueden, pudiendo triunfar con el palo de triunfo. Se juegan bazas hasta agotar las manos y el talón se incorpora según la variante. Al concluir la partida se contabilizan los puntos de cartas capturadas (ases y dieces valen 10, el resto 0) y los bonos; el declarador y su socio ganan si alcanzan al menos 36 puntos, de lo contrario pierden y pagan a los defensores. La partida termina cuando se decide el pago o se acuerda jugar varias manos.\nVariante y reglas investigadas para este paso. Fuentes: https://www.pagat.com/marriage/anrufen.html ; https://www.elsteinergames.com/games/koenigrufen ; https://www.pagat.com/tarot/koenig.html. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "konigrufen",
+        "aliases": [
+          "Königrufen",
+          "Calling the King",
+          "Anrufen"
+        ],
+        "sources": [
+          "https://www.pagat.com/marriage/anrufen.html",
+          "https://www.elsteinergames.com/games/koenigrufen",
+          "https://www.pagat.com/tarot/koenig.html"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Se revisaron los artículos indexados de Wikipedia y Pagat sobre Barbu y Königrufen, obteniendo descripciones completas de reglas, contratos, puntuación y flujo de juego. Ambos juegos son tradicionales, se juegan con baraja francesa o tarot, y sus variantes están bien documentadas en las fuentes consultadas.",
+    "sources": [
+      {
+        "title": "Barbu (card game) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Barbu_(game)"
+      },
+      {
+        "title": "Barbu (card game)",
+        "url": "https://en.wikipedia.org/wiki/Barbu_(card_game)"
+      },
+      {
+        "title": "Rules of Card Games: Anrufen",
+        "url": "https://www.pagat.com/marriage/anrufen.html"
+      },
+      {
+        "title": "Calling the King - Elsteiner Games",
+        "url": "https://www.elsteinergames.com/games/koenigrufen"
+      },
+      {
+        "title": "Königrufen - card game rules",
+        "url": "https://www.pagat.com/tarot/koenig.html"
+      }
+    ]
+  }
+}
