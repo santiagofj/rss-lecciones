@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "konigrufen",
+  "generatedAt": "2026-12-31T10:23:55.143Z",
+  "steps": [
+    {
+      "id": "kozel",
+      "unitId": "juegos-del-mundo",
+      "topicId": "kozel",
+      "title": "Kozel",
+      "objective": "Alcanzar la mayor puntuación posible ganando bazas y usando combinaciones especiales (Moscow o Molodka) que otorgan el derecho de liderar sin haber ganado la baza previa.",
+      "brief": "Jugadores: de 2 a 4 (parejas cuando son 4). Baraja: 36 cartas (6‑A de cada palo); la 6 de picas (shokha) es super‑trump. Reparto: 4 cartas a cada jugador, el resto forma el stock y se voltea la siguiente carta como palo de triunfo. Juego: el líder juega de 1 a 4 cartas del mismo palo; los seguidores deben jugar el mismo número de cartas, sin obligación de seguir palo. La shokha gana a cualquier carta. Después de cada baza se reponen las manos hasta 4 cartas desde el stock. Si un jugador tiene una combinación Moscow (cuatro ases y dieces, al menos un as, la 6 de picas puede sustituir a un diez) o Molodka (cuatro cartas del mismo palo o tres más la 6 de picas), puede declararla y liderar la siguiente baza aun cuando no haya ganado la previa; Moscow tiene prioridad sobre Molodka. Puntuación: cada baza vale un punto; las combinaciones declaradas otorgan la ventaja de liderar pero no puntos adicionales. Fin del juego: cuando el stock se agota y se juegan todas las bazas, se suman los puntos; el equipo o jugador con la mayor puntuación gana la partida.\nVariante y reglas investigadas para este paso. Fuentes: https://cardrulesplus.com/games/kozel ; https://www.pagat.com/aceten/bura.html. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "kozel",
+        "aliases": [
+          "Kozel",
+          "Bura",
+          "Goat"
+        ],
+        "sources": [
+          "https://cardrulesplus.com/games/kozel",
+          "https://www.pagat.com/aceten/bura.html"
+        ]
+      }
+    },
+    {
+      "id": "kaiser",
+      "unitId": "juegos-del-mundo",
+      "topicId": "kaiser",
+      "title": "Kaiser",
+      "objective": "Ser el primer equipo en alcanzar 52 o más puntos mediante la captura de bazas, el 5 de corazones (+5) y evitando el 3 de picas (‑3).",
+      "brief": "Jugadores: 4, en dos parejas sentadas frente a frente. Baraja: 32 cartas, usando 7‑A de cada palo, sustituyendo el 7 de picas por el 3 de picas y el 7 de corazones por el 5 de corazones. Reparto: 8 cartas a cada jugador, una a una en sentido horario. Fase de puja: cada jugador anuncia cuántos puntos cree que su equipo puede conseguir; el mejor postor elige el palo de triunfo (o sin triunfo) y lidera la primera baza. Juego: se juega en sentido horario; cada jugador debe seguir el palo liderado si puede, si no, puede jugar cualquier carta, incluida una de triunfo. La baza la gana la carta de triunfo más alta o, si no hay triunfos, la carta más alta del palo liderado. El ganador lleva la baza y lidera la siguiente. Puntuación: 1 punto por cada baza ganada, +5 puntos por capturar el 5 de corazones, –3 puntos por capturar el 3 de picas. Se suman los puntos obtenidos en la mano; el equipo que primero alcance 52 puntos totales gana la partida.\nVariante y reglas investigadas para este paso. Fuentes: https://www.pagat.com/pointtrk/kaiser.html ; https://derevo.ca/pages/kaiser. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "kaiser",
+        "aliases": [
+          "Kaiser"
+        ],
+        "sources": [
+          "https://www.pagat.com/pointtrk/kaiser.html",
+          "https://derevo.ca/pages/kaiser"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Se identificaron dos juegos de naipes tradicionales que cumplen con los requisitos: Kozel (también conocido como Bura) y Kaiser. Ambos son juegos de bazas con barajas modificadas, incluyen mecanismos de anuncio de combinaciones especiales o pujas, y sus reglas completas se encuentran en los documentos indexados. No aparecen variantes menores ni versiones de casino.",
+    "sources": [
+      {
+        "title": "How to Play Kozel | CardRules+",
+        "url": "https://cardrulesplus.com/games/kozel"
+      },
+      {
+        "title": "Bura and Kozel - card game rules",
+        "url": "https://www.pagat.com/aceten/bura.html"
+      },
+      {
+        "title": "Rules of Card Games: Kaiser",
+        "url": "https://www.pagat.com/pointtrk/kaiser.html"
+      },
+      {
+        "title": "Kaiser — Rules & how to play | Derevo",
+        "url": "https://derevo.ca/pages/kaiser"
+      }
+    ]
+  }
+}
