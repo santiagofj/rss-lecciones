@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "afterStepId": "kaiser",
+  "generatedAt": "2027-01-02T10:00:11.466Z",
+  "steps": [
+    {
+      "id": "thirty-one-scat",
+      "unitId": "juegos-del-mundo",
+      "topicId": "thirty-one-scat",
+      "title": "Thirty‑one (Scat)",
+      "objective": "Reach exactly 31 points in a single suit or avoid being the lowest hand when the round ends, thereby staying in the game longer than opponents.",
+      "brief": "Players: 2–9. Deck: standard 52‑card French‑suit deck, no cards removed. Setup: each player receives three cards face‑down; one card is turned face‑up to start the discard pile, the rest form the stock. Play proceeds clockwise. On a turn a player draws the top card from either the stock or the discard pile, then discards one card to the discard pile (only one exchange per turn). A player may also exchange all three hand cards with the three centre cards in one turn. After drawing and discarding, if a player’s hand totals 31 points in one suit they immediately reveal it and win the hand; all others lose. If no 31 is declared, play continues until the stock is exhausted or all players knock. Knocking ends the round; the player with the lowest hand score loses a life (penny). Scoring: each player starts with three lives (pennies); losing a round costs one life, knocking and losing costs two if available. The game ends when only one player retains a life.\nVariante y reglas investigadas para este paso. Fuentes: https://gambiter.com/cards/draw/scat.html ; https://www.foxborojaycees.org?page_id=4049 ; https://thenerdy.com/how-to-play-31. Enseñar sólo este juego, sin inventar próximos títulos.",
+      "game": {
+        "key": "thirty-one-scat",
+        "aliases": [
+          "31",
+          "Scat",
+          "Ride the Bus",
+          "Blitz"
+        ],
+        "sources": [
+          "https://gambiter.com/cards/draw/scat.html",
+          "https://www.foxborojaycees.org?page_id=4049",
+          "https://thenerdy.com/how-to-play-31"
+        ]
+      }
+    }
+  ],
+  "research": {
+    "text": "Only the classic three‑card game 31 (also known as Scat, Ride the Bus or Blitz) is fully documented in the indexed sources. The excerpts provide complete rules covering setup, turn structure, drawing/discarding, declaring 31, knocking, scoring with lives/pennies and end‑of‑round resolution. No other traditional card game meets the completeness criterion, so the list contains a single entry.",
+    "sources": [
+      {
+        "title": "31 (Scat) - Rules and strategy of card games",
+        "url": "https://gambiter.com/cards/draw/scat.html"
+      },
+      {
+        "title": "Scat 31 card game – Foxboro Jaycees",
+        "url": "https://www.foxborojaycees.org?page_id=4049"
+      },
+      {
+        "title": "How to Play 31 (Scat): Rules, Scoring, and Gameplay | The Nerdy",
+        "url": "https://thenerdy.com/how-to-play-31"
+      }
+    ]
+  }
+}
